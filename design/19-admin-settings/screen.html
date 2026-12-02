@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed":"#d1e4ff","secondary":"#006a63","secondary-fixed":"#9cf2e8","on-primary-container":"#95bff1","on-tertiary-fixed-variant":"#643f00","tertiary":"#4c2e00","on-primary-fixed-variant":"#184974","surface-container-highest":"#dce2f3","on-primary":"#ffffff","surface-container-high":"#e2e8f8","surface-container-lowest":"#ffffff","on-tertiary":"#ffffff","secondary-fixed-dim":"#80d5cb","on-surface-variant":"#42474f","surface-container-low":"#f0f3ff","outline-variant":"#c2c7d0","tertiary-container":"#6a4300","surface":"#f9f9ff","secondary-container":"#99efe5","outline":"#72777f","on-background":"#151c27","tertiary-fixed":"#ffddb5","background":"#f9f9ff","on-tertiary-fixed":"#2a1800","on-tertiary-container":"#e9b268","on-error":"#ffffff","error-container":"#ffdad6","error":"#ba1a1a","on-secondary-fixed":"#00201d","surface-tint":"#35618d","surface-dim":"#d3daea","on-surface":"#151c27","surface-container":"#e7eefe","on-error-container":"#93000a","on-primary-fixed":"#001d35","primary-fixed-dim":"#a0cafc","primary":"#00375e","inverse-on-surface":"#ebf1ff","on-secondary-container":"#006f67","tertiary-fixed-dim":"#f5bc72","surface-bright":"#f9f9ff","surface-variant":"#dce2f3","inverse-primary":"#a0cafc","inverse-surface":"#2a313d","on-secondary":"#ffffff","on-secondary-fixed-variant":"#00504a","primary-container":"#1f4e79"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","space-sm":"0.5rem","gutter":"1.5rem","margin":"1.5rem","space-xs":"0.25rem"},"fontFamily":{"headline-lg":["Inter"],"headline-md":["Inter"],"title-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"headline-sm":["Inter"]},"fontSize":{"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["16px",{"lineHeight":"24px","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between py-space-lg"><div class="flex flex-col"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm"><img alt="FleetDocs Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjd35Jq4-JYaoPfHkw6wlqCI1cr9tLoOVNzjmXEZFAT7Llg2GjG1GWJGnyvnQM2OcHaRGgIOqmlKHqjnZC9BMC9oAOF24HZz8E4VIV4RAghniSu2GGXCzR-ET5Ec_q7EEeyN2ERll3MBQQ-dDhZYGxBxxalt8O4EPC_yNrhf13N7zmKpLXNXxLYlpOvItljgaJgp0KUR1UprhB8X1StzxHPZtKrQnSD-hW8mSxyYtz"/><span class="font-title-lg text-title-lg text-primary">FleetDocs</span></div><nav class="flex flex-col gap-space-xs px-space-md" data-active-classes="bg-primary-container text-on-primary font-semibold"><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#">Dashboard</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="vehicles" href="#">Vehicles</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="drivers" href="#">Drivers</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="companies" href="#">Companies</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alerts" href="#">Alerts</a></nav></div><div class="px-space-md pt-space-md border-t border-outline-variant"><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary font-semibold"><a aria-current="page" class="flex items-center justify-between px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary font-semibold" data-path="settings" href="#"><span>Settings</span><span class="px-space-xs py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wide">Admin</span></a><div class="pl-space-md flex flex-col gap-space-xs pt-space-xs"><a class="flex items-center px-space-sm py-space-xs rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="document-types" href="#">Document Types</a><a class="flex items-center px-space-sm py-space-xs rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alert-schedule" href="#">Alert Schedule</a><a class="flex items-center px-space-sm py-space-xs rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="users" href="#">Users</a><a class="flex items-center px-space-sm py-space-xs rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="audit-log" href="#">Audit Log</a></div></nav></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 bg-surface-container-lowest border-b border-outline-variant z-40"><div class="h-16 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex-1 max-w-md relative"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface-container-low border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Search vehicles, drivers, or docs..." type="text"/></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center">4</span></button><div class="flex items-center gap-space-sm pl-space-sm border-l border-outline-variant"><img alt="Rajesh Sharma" class="w-9 h-9 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpD2TXiZTyztx6TONFAcO4fkBYWtmhMR-AKtybC96pEpVxcxqNQFQWBHh6kbxbRFeAbp6pVCgzsAadtDaNBVcRlzFOAK3R1E9BqFdNnZFpv946v46RZ85Jo_us0vAI4f1lM7qLJS5JNCkn778KKo-78DANNNryufojBloPuC2qrnmFWeK2WLSFALo9GACs9XvU3yo2IR5dJRVATFUG8p_lh_yUyM7_v8aNOqXBVLgJ"/><div class="flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-medium leading-none">Rajesh Sharma</span><span class="font-label-sm text-label-sm text-on-surface-variant">Fleet Admin</span></div><span class="material-symbols-outlined text-on-surface-variant text-base">expand_more</span></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Floating Notification Bar / Unsaved Notice -->
+<div class="px-margin pt-space-md">
+<div class="bg-surface-container-lowest shadow-sm rounded-lg p-space-md flex flex-wrap items-center justify-between gap-space-md">
+<!-- Breadcrumb & Page Meta -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">FleetDocs</a>
+<span>/</span>
+<a class="hover:text-primary transition-colors" href="#">Admin Console</a>
+<span>/</span>
+<span class="text-on-surface font-semibold">Settings</span>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<h1 class="font-headline-md text-headline-md text-on-surface tracking-tight">System &amp; Compliance Settings</h1>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold tracking-wide shadow-sm">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+            Role: Super Admin
+          </span>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+            Sync: Live (v4.19.3)
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-4xl">
+          Configure statutory document parameters, automated Indian Motor Vehicles Act compliance reminders, team role-based access, and immutable ledger audit entries.
+        </p>
+</div>
+<!-- Global Actions -->
+<div class="flex items-center gap-space-sm self-end lg:self-center">
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low text-primary font-label-md text-label-md hover:bg-surface-container transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+          Export Config
+        </button>
+<button class="relative inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:opacity-95 transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-lg">save</span>
+          Save Changes
+          <span class="absolute -top-1 -right-1 flex h-3 w-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed-dim opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3 w-3 bg-secondary"></span>
+</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Body Layout: Two-column Architecture -->
+<div class="px-margin py-space-lg flex flex-col lg:flex-row gap-space-lg items-start">
+<!-- LEFT SUB-NAVIGATION PANEL (260px desktop width) -->
+<aside class="w-full lg:w-[260px] flex-shrink-0 flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-lg p-space-sm shadow-sm flex flex-col gap-space-xs">
+<div class="px-space-sm py-space-xs font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+          Configuration Sections
+        </div>
+<!-- Tab 1: Document Types (Active) -->
+<a class="group flex items-center justify-between px-space-sm py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md transition-all" href="#section-doc-types">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-on-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">description</span>
+<span class="truncate font-semibold">Document Types</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-lowest text-primary font-label-sm text-label-sm font-bold">14 Types</span>
+</a>
+<!-- Tab 2: Alert Schedule -->
+<a class="group flex items-center justify-between px-space-sm py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all" href="#section-alert-schedule">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+<span class="truncate">Alert Schedule</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">8:00 AM</span>
+</a>
+<!-- Tab 3: Users & Permissions -->
+<a class="group flex items-center justify-between px-space-sm py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all" href="#section-users">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="truncate">Users &amp; Roles</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm">6 Active</span>
+</a>
+<!-- Tab 4: Audit Log -->
+<a class="group flex items-center justify-between px-space-sm py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface font-label-md text-label-md transition-all" href="#section-audit">
+<div class="flex items-center gap-space-sm min-w-0">
+<span class="material-symbols-outlined text-[20px]">history</span>
+<span class="truncate">Audit Trail</span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Live
+          </span>
+</a>
+</div>
+<!-- Quick Metrics Summary Widget -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Fleet Coverage</span>
+<span class="font-label-sm text-label-sm font-semibold text-secondary">98.4% Compliant</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-2 overflow-hidden flex">
+<div class="bg-secondary h-full" style="width: 84%"></div>
+<div class="bg-secondary-fixed-dim h-full" style="width: 14%"></div>
+<div class="bg-error h-full" style="width: 2%"></div>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant pt-1">
+<span>142 Vehicles</span>
+<span>48 Drivers</span>
+<span>6 Entities</span>
+</div>
+</div>
+<!-- Security Notice Card -->
+<div class="bg-surface-container-low rounded-lg p-space-md flex flex-col gap-space-xs shadow-sm">
+<div class="flex items-center gap-space-xs text-primary font-title-lg text-title-lg">
+<span class="material-symbols-outlined text-[20px]">policy</span>
+<span>Admin Privilege</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant leading-relaxed">
+          Statutory thresholds are bound by Motor Vehicles Act, 1988 (Sec 56, 146). Only credentials possessing Super Admin role can modify warning cut-offs and regulatory dispatch lists.
+        </p>
+<div class="pt-space-xs flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Active Session ID</span>
+<span class="font-mono text-on-surface">#SEC-7719</span>
+</div>
+</div>
+</aside>
+<!-- RIGHT MAIN CONTENT PANELS -->
+<div class="flex-1 w-full min-w-0 flex flex-col gap-space-xl">
+<!-- ================= SECTION 1: DOCUMENT TYPES ================= -->
+<section class="bg-surface-container-lowest rounded-lg shadow-sm p-space-lg flex flex-col gap-space-md" id="section-doc-types">
+<!-- Section Header & Filter Controls -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">folder_managed</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Statutory &amp; Custom Document Types</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+              Manage mandatory vehicle, driver, and company compliance documents, statutory codes, and offset dispatch frequencies.
+            </p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:opacity-95 shadow-sm transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+              + Add Document Type
+            </button>
+</div>
+</div>
+<!-- Filter Sub-bar -->
+<div class="bg-surface-container-low p-space-sm rounded-lg flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs flex-wrap">
+<button class="px-space-md py-1.5 rounded-lg bg-primary text-on-primary font-label-md text-label-md shadow-sm" type="button">
+              All Sections (14)
+            </button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm" type="button">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-primary">local_shipping</span>
+                Vehicle (7)
+              </span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm" type="button">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">person</span>
+                Driver (4)
+              </span>
+</button>
+<button class="px-space-md py-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm" type="button">
+<span class="inline-flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">corporate_fare</span>
+                Company (3)
+              </span>
+</button>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto">
+<div class="relative w-full md:w-64">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg">search</span>
+<input class="w-full pl-9 pr-space-sm py-1.5 bg-surface-container-lowest rounded-lg font-body-md text-label-md text-on-surface placeholder:text-on-surface-variant shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Search by name or Section act..." type="text"/>
+</div>
+<button class="p-1.5 rounded-lg bg-surface-container-lowest text-on-surface-variant hover:text-on-surface shadow-sm" type="button">
+<span class="material-symbols-outlined text-lg">filter_list</span>
+</button>
+</div>
+</div>
+<!-- Document Types Data Table -->
+<div class="overflow-x-auto rounded-lg shadow-sm bg-surface-container-lowest">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+<th class="py-space-sm px-space-md">Section</th>
+<th class="py-space-sm px-space-md">Document Name &amp; Legal Ref</th>
+<th class="py-space-sm px-space-md">Mandatory</th>
+<th class="py-space-sm px-space-md">Reminder Offsets</th>
+<th class="py-space-sm px-space-md">Status</th>
+<th class="py-space-sm px-space-md text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-label-md text-label-md">
+<!-- Item 1: Vehicle Insurance -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px]">local_shipping</span>
+                    Vehicle
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Commercial Vehicle Insurance (Form B)</span>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-mono">Sec 146 MV Act</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Annual Comprehensive + Third Party</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-2">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<span class="font-label-sm text-label-sm font-semibold text-secondary">Mandatory</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">60d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">30d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">15d</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-mono font-label-sm text-label-sm font-bold">1d</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" title="Edit Schema" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-secondary transition-colors" title="Notification Rules" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" title="More" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Item 2: Fitness Certificate -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px]">local_shipping</span>
+                    Vehicle
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Fitness Certificate (FC)</span>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-mono">Sec 56 MV Act</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">RTO Inspection Inspection Mandate</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-2">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<span class="font-label-sm text-label-sm font-semibold text-secondary">Mandatory</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">45d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">30d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">15d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">7d</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-secondary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Item 3: National Permit -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px]">local_shipping</span>
+                    Vehicle
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">National Goods Permit (Form 48)</span>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-mono">Form 48 / Rule 87</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">All India Inter-State Operations</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-2">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<span class="font-label-sm text-label-sm font-semibold text-secondary">Mandatory</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">60d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">30d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">15d</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-secondary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Item 4: Driver Commercial Licence -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px]">person</span>
+                    Driver
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Commercial Driving Licence (HMV / Trans)</span>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-mono">Form 7</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Heavy Motor Vehicle endorsement with HazMat</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-2">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<span class="font-label-sm text-label-sm font-semibold text-secondary">Mandatory</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">90d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">30d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">7d</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-secondary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Item 5: Driver Medical Cert Form 1A -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px]">person</span>
+                    Driver
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Medical Fitness Certificate</span>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-mono">Form 1A</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Vision check &amp; Registered Practitioner certification</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-2">
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<span class="font-label-sm text-label-sm font-semibold text-secondary">Mandatory</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">30d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">7d</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-secondary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Item 6: PCMC Trade Licence (Company) -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[15px]">corporate_fare</span>
+                    Company
+                  </span>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Municipal Trade &amp; Establishment Licence</span>
+<div class="flex items-center gap-2 mt-0.5">
+<span class="font-label-sm text-label-sm px-1.5 py-0.5 rounded bg-surface-container text-on-surface font-mono">PCMC / PMC Sec 376</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Regional depot operational compliance</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-2">
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Optional</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">30d</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container font-mono font-label-sm text-label-sm text-on-surface">15d</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-secondary transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+</button>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- ================= SECTION 2: ALERT SCHEDULE ================= -->
+<section class="bg-surface-container-lowest rounded-lg shadow-sm p-space-lg flex flex-col gap-space-lg" id="section-alert-schedule">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">schedule_send</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Automated Expiration Alerts &amp; Dispatch Timers</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+              Specify global trigger triggers, daily digest cron schedule, and multi-channel delivery rules (SMS, WhatsApp, Email).
+            </p>
+</div>
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Active Channels:</span>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">chat</span> WhatsApp API
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">mail</span> Email Digest
+            </span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">notifications</span> In-App Push
+            </span>
+</div>
+</div>
+<!-- 2-Column Schedule Configuration Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left Col: Alert Offsets Checklist -->
+<div class="lg:col-span-7 bg-surface-container-low p-space-md rounded-lg flex flex-col gap-space-sm shadow-sm">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">checklist</span>
+              System Expiration Notification Triggers
+            </span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+              When documents approach expiration, alerts are automatically triggered for fleet managers and allocated drivers.
+            </p>
+<div class="flex flex-col gap-2.5 pt-space-xs">
+<!-- Item -->
+<label class="flex items-start gap-space-sm p-2.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-semibold text-on-surface">60 Days Prior to Expiry</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Advisory</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Useful for RTO Fitness Certificate re-inspection scheduling and National Permits.</span>
+</div>
+</label>
+<!-- Item -->
+<label class="flex items-start gap-space-sm p-2.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-semibold text-on-surface">30 Days Prior to Expiry</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Recommended</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Standard renewal window for General Insurance, Pollution (PUC), and Driver Licences.</span>
+</div>
+</label>
+<!-- Item -->
+<label class="flex items-start gap-space-sm p-2.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-semibold text-on-surface">15 Days Prior to Expiry</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">Action Required</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Escalation notice dispatched to Transport Depot Incharge and Compliance Manager.</span>
+</div>
+</label>
+<!-- Item -->
+<label class="flex items-start gap-space-sm p-2.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-semibold text-on-surface">7 Days Prior to Expiry</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">Urgent</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Daily warning on vehicle allocation screen; automated WhatsApp reminder to driver.</span>
+</div>
+</label>
+<!-- Item -->
+<label class="flex items-start gap-space-sm p-2.5 rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<input checked="" class="mt-1 h-4 w-4 rounded text-primary focus:ring-secondary" type="checkbox"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Day of Expiry (at 00:01 AM) &amp; Overdue Daily</span>
+<span class="px-2 py-0.5 rounded-full bg-error text-on-error font-label-sm text-label-sm font-bold">Critical</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Immediate freeze notice; flag vehicle on dispatch board as "Grounding Recommended".</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Right Col: Dispatch Timers & Quiet Hours -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Time Picker Card -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col gap-space-sm shadow-sm">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">alarm</span>
+                Daily Morning Summary Time
+              </span>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+                Consolidated batch digest dispatched to fleet supervisors and regulatory administrators.
+              </p>
+<div class="mt-space-xs flex items-center gap-space-sm">
+<div class="bg-surface-container-lowest px-4 py-3 rounded-lg shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-2xl">schedule</span>
+<input class="font-headline-sm text-headline-sm text-on-surface font-mono bg-transparent w-28 focus:outline-none" type="text" value="08:00 AM"/>
+</div>
+<div class="flex flex-col">
+<span class="px-2.5 py-1 rounded bg-surface-container text-on-surface font-mono font-label-sm text-label-sm font-semibold">IST (UTC +5:30)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">Pune Depot Base</span>
+</div>
+</div>
+</div>
+<!-- Quiet Hours Rule -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col gap-space-sm shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold flex items-center gap-1.5">
+<span class="material-symbols-outlined text-tertiary-container text-[20px]">bedtime</span>
+                  Quiet Hours (No Non-Critical SMS)
+                </span>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">
+                Prevents WhatsApp and SMS pings to drivers and staff between designated night hours, except for instant vehicle impound risks.
+              </p>
+<div class="flex items-center gap-space-sm bg-surface-container-lowest p-2.5 rounded-lg mt-1 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-on-surface-variant text-[18px]">nightlight</span>
+<span class="font-mono font-semibold">08:00 PM</span>
+<span class="text-on-surface-variant">to</span>
+<span class="font-mono font-semibold">08:00 AM IST</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= SECTION 3: USERS & PERMISSIONS WITH MODAL DIALOG ================= -->
+<section class="bg-surface-container-lowest rounded-lg shadow-sm p-space-lg flex flex-col gap-space-lg relative" id="section-users">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">manage_accounts</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Team Members &amp; Access Control</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+              Control granular access permissions for transport coordinators, compliance officers, and depot dispatchers.
+            </p>
+</div>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:opacity-95 shadow-sm transition-all self-start lg:self-center" type="button">
+<span class="material-symbols-outlined text-[18px]">person_add</span>
+            + Invite User
+          </button>
+</div>
+<!-- Users Table -->
+<div class="overflow-x-auto rounded-lg shadow-sm bg-surface-container-lowest">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+<th class="py-space-sm px-space-md">User &amp; Organization</th>
+<th class="py-space-sm px-space-md">Role</th>
+<th class="py-space-sm px-space-md">Status</th>
+<th class="py-space-sm px-space-md">Last Login (IST)</th>
+<th class="py-space-sm px-space-md text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-label-md text-label-md">
+<!-- User 1 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Corporate headshot of Rajesh Sharma, a middle-aged Indian fleet logistics business owner with glasses wearing a crisp blue collared shirt with warm ambient office lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3kgVBhCLRt472ihQwodJ-VcMQi9oHhVBQ0n-8h7avv9kvTOM7HDXDuU21_kQK50BvbN50GF4VIAc8mn7Mjjg6tMtTZeBZr0PbE_cE8Pw63W1lTd8bitQYVhQWjhRLs4nyrjyX1et2O989oJIKB1KoeeqxHpc2R2gcE4eOCQWUBr_ZonCBktoAcOnM2tul13E2-DITONEaFmcid1f69iIbgwzU6qgNleMKT2ud21Iy"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Rajesh Sharma</span>
+<span class="material-symbols-outlined text-secondary text-[16px]" title="Identity Verified">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">rajesh@sailogistics.in</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm text-label-sm font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+                    Super Admin
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle font-mono font-label-sm text-label-sm text-on-surface">
+                  Today, 09:45 AM
+                </td>
+<td class="py-space-md px-space-md align-middle text-right">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold mr-3" type="button">Edit Role</button>
+<button class="text-on-surface-variant hover:text-on-surface font-label-sm text-label-sm" type="button">Session Logs</button>
+</td>
+</tr>
+<!-- User 2 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Portrait of Sunil Kadam, an Indian transport depot operations supervisor in his 30s wearing a high-visibility logistics jacket in a modern warehouse depot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-nldgb9pwxwg4KhO0La6_RaNDWMWVtGDh36YVwI6TdEn6Yx9XTDZJ3_0WcOgXmTqzyk6NITBmpA42DHkAm4V9McP5EHmvVBk18LaV1hjBvTawL6oIRnHAlAamNXQWGXNludt_oUuGVC6NOCOoWW35IIPtt4hHNp2RhAw9ECBji4rTA7scmCmQk1s6C6ygJgFYXbaniGL7Nu-O0-iO1SSe-90Wi35wul3bjp8ANGlY"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Sunil Kadam</span>
+<span class="material-symbols-outlined text-secondary text-[16px]" title="Identity Verified">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">sunil.kadam@sailogistics.in</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">
+                    Fleet Supervisor
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle font-mono font-label-sm text-label-sm text-on-surface">
+                  Yesterday, 04:20 PM
+                </td>
+<td class="py-space-md px-space-md align-middle text-right">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold mr-3" type="button">Edit Role</button>
+<button class="text-error hover:underline font-label-sm text-label-sm" type="button">Revoke</button>
+</td>
+</tr>
+<!-- User 3 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Professional portrait of Anita Deshmukh, an Indian female corporate compliance executive in formal work attire sitting in an office environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJmXfu1pHau2t9xQ1BSuvZAgLNklDDorBMeJoOIuETByXjr7zFf7JEclANNaY0rZe8wTYOF6NNUJzwvpDevFk5_t07XObfRW6xPppfx6yV5H0igDY2H3sZddo-CbJBx9ok1yVClME4N5ajwagu4KFDn-f7wuWOILhMytkerEgwA41Z7BQ_ztPQ3znb3V_5BVnnAlnwJPid78NTWRbwv6xCcY3exUrqA0_VuLDkOKKm"/>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Anita Deshmukh</span>
+<span class="material-symbols-outlined text-secondary text-[16px]" title="Identity Verified">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">anita.d@sailogistics.in</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">
+                    Compliance Officer
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> Active
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle font-mono font-label-sm text-label-sm text-on-surface">
+                  28 Nov, 11:15 AM
+                </td>
+<td class="py-space-md px-space-md align-middle text-right">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold mr-3" type="button">Edit Role</button>
+<button class="text-error hover:underline font-label-sm text-label-sm" type="button">Revoke</button>
+</td>
+</tr>
+<!-- User 4 (Pending) -->
+<tr class="hover:bg-surface-container-low transition-colors bg-surface-container-low/50">
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-on-tertiary-fixed">
+                      VS
+                    </div>
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg text-on-surface font-semibold">Vikram Shinde</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">vikram.shinde@sailogistics.in</span>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm font-semibold">
+                    Dispatch Manager
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[13px]">pending</span> Invited (Pending)
+                  </span>
+</td>
+<td class="py-space-md px-space-md align-middle font-mono font-label-sm text-label-sm text-on-surface-variant">
+                  Invitation Sent 2h ago
+                </td>
+<td class="py-space-md px-space-md align-middle text-right">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold mr-3" type="button">Resend Invite</button>
+<button class="text-on-surface-variant hover:text-error font-label-sm text-label-sm" type="button">Cancel</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- ================= VISIBLE INVITE USER MODAL DIALOG OVERLAY PREVIEW ================= -->
+<div class="mt-space-md bg-surface-container-low p-space-lg rounded-xl shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-sm bg-surface-container-low">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">forward_to_inbox</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Invite New Team Member</h3>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm">Access Provisioning</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Field 1: Full Name -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Full Name *</label>
+<input class="w-full px-space-sm py-2 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-label-md shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary" type="text" value="Pooja Kulkarni"/>
+</div>
+<!-- Field 2: Work Email -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Work Email *</label>
+<input class="w-full px-space-sm py-2 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-label-md shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary" type="email" value="pooja.k@sailogistics.in"/>
+</div>
+<!-- Field 3: Role Dropdown -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Role &amp; Permissions *</label>
+<select class="w-full px-space-sm py-2 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-label-md shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary">
+<option selected="">Compliance Admin</option>
+<option>Depot Fleet Supervisor</option>
+<option>Dispatch Operator</option>
+<option>Auditor (Read Only)</option>
+</select>
+</div>
+<!-- Field 4: Depot Assignment -->
+<div class="flex flex-col gap-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Depot Assignment *</label>
+<select class="w-full px-space-sm py-2 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-label-md shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary">
+<option selected="">Pune MIDC Hub (Main Depot)</option>
+<option>Mumbai Bhiwandi Logistics Park</option>
+<option>Nagpur Central Transit Yard</option>
+<option>All Depots (Corporate)</option>
+</select>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-xs flex-wrap gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">info</span>
+              An activation invitation with SSO login credentials will be dispatched instantly.
+            </span>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors" type="button">
+                Cancel
+              </button>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:opacity-95 shadow-sm transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[18px]">send</span>
+                Send Invite
+              </button>
+</div>
+</div>
+</div>
+</section>
+<!-- ================= SECTION 4: COMPLIANCE AUDIT LOG WITH BEFORE/AFTER DIFF DRAWER ================= -->
+<section class="bg-surface-container-lowest rounded-lg shadow-sm p-space-lg flex flex-col gap-space-lg" id="section-audit">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Regulatory Audit Trail &amp; Tamper-Proof Log</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">
+              Cryptographically verified audit trail tracking all document alterations, renewals, and system parameter modifications.
+            </p>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-secondary text-[16px]">lock</span>
+            Ledger Hash: <span class="font-mono text-on-surface font-semibold">SHA-256 #0x7F89..2A</span>
+</div>
+</div>
+<!-- Audit Table & Live Diff Drawer Split -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Audit History Table (Col 7) -->
+<div class="lg:col-span-6 overflow-x-auto rounded-lg shadow-sm bg-surface-container-lowest">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+<th class="py-space-sm px-space-md">Timestamp (IST)</th>
+<th class="py-space-sm px-space-md">Actor</th>
+<th class="py-space-sm px-space-md">Action</th>
+<th class="py-space-sm px-space-md text-right">Inspection</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-label-md text-label-md">
+<!-- Row 1: Selected / Inspected -->
+<tr class="bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-mono font-semibold text-on-surface">01 Dec 2026, 11:42 AM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">MH 12 AB 1234 (Tata Prima)</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="font-label-md text-label-md text-on-surface font-medium">Rajesh Sharma</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Super Admin</span>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">
+                      RENEWAL_APPROVED
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-semibold shadow-sm">
+<span class="material-symbols-outlined text-[14px]">visibility</span>
+                      Diff Open
+                    </span>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-mono font-semibold text-on-surface">01 Dec 2026, 10:15 AM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Driver DL-1420110012345</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="font-label-md text-label-md text-on-surface font-medium">System OCR Daemon</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Automated Parser</span>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface font-label-sm text-label-sm font-semibold">
+                      DOCUMENT_UPLOADED
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold" type="button">
+                      View Diff
+                    </button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-mono font-semibold text-on-surface">30 Nov 2026, 05:40 PM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">System Schedule Config</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="font-label-md text-label-md text-on-surface font-medium">Anita Deshmukh</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Compliance Officer</span>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+                      ALERT_SCHEDULE_MODIFIED
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold" type="button">
+                      View Diff
+                    </button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-space-md px-space-md">
+<div class="flex flex-col">
+<span class="font-mono font-semibold text-on-surface">30 Nov 2026, 02:18 PM</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">User: Vikram Shinde</span>
+</div>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="font-label-md text-label-md text-on-surface font-medium">Rajesh Sharma</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Super Admin</span>
+</td>
+<td class="py-space-md px-space-md align-middle">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm font-semibold">
+                      USER_INVITED
+                    </span>
+</td>
+<td class="py-space-md px-space-md align-middle text-right">
+<button class="text-primary hover:underline font-label-sm text-label-sm font-semibold" type="button">
+                      View Diff
+                    </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Audit Inspection — Change Diff Card / Drawer (Col 5) -->
+<div class="lg:col-span-6 bg-surface-container-low rounded-xl p-space-md shadow-md flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[20px]">difference</span>
+<span class="font-title-lg text-title-lg text-on-surface font-bold">Audit Inspection — Diff #AUD-9821</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">
+                  Vehicle: Commercial Insurance (MH 12 AB 1234) • Changed by Rajesh Sharma
+                </span>
+</div>
+<span class="px-2 py-1 rounded bg-secondary-container text-on-secondary-container font-mono font-label-sm text-label-sm font-bold">
+                BLOCK #48102
+              </span>
+</div>
+<!-- Diff Table -->
+<div class="overflow-x-auto rounded-lg bg-surface-container-lowest shadow-sm">
+<table class="w-full text-left border-collapse text-label-md">
+<thead>
+<tr class="bg-surface-container font-label-sm text-label-sm text-on-surface-variant">
+<th class="py-2 px-3">Field</th>
+<th class="py-2 px-3">Before (Previous State)</th>
+<th class="py-2 px-3">After (Committed State)</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<!-- Expiry Date Diff -->
+<tr>
+<td class="py-2.5 px-3 font-semibold text-on-surface">Expiry Date</td>
+<td class="py-2.5 px-3 bg-error-container/40">
+<span class="font-mono text-error font-semibold line-through">28 Nov 2026 (Expired)</span>
+</td>
+<td class="py-2.5 px-3 bg-secondary-container/50">
+<span class="font-mono text-on-secondary-container font-bold">30 Nov 2027 (Active)</span>
+</td>
+</tr>
+<!-- Policy Number Diff -->
+<tr>
+<td class="py-2.5 px-3 font-semibold text-on-surface">Policy Number</td>
+<td class="py-2.5 px-3 bg-error-container/40">
+<span class="font-mono text-error font-semibold line-through">OG-23-1902-1801-00003892</span>
+</td>
+<td class="py-2.5 px-3 bg-secondary-container/50">
+<span class="font-mono text-on-secondary-container font-bold">OG-24-1902-1801-00004910</span>
+</td>
+</tr>
+<!-- Declared Value -->
+<tr>
+<td class="py-2.5 px-3 font-semibold text-on-surface">Insured Declared Value (IDV)</td>
+<td class="py-2.5 px-3 bg-error-container/40">
+<span class="font-mono text-error font-semibold line-through">₹26,00,000</span>
+</td>
+<td class="py-2.5 px-3 bg-secondary-container/50">
+<span class="font-mono text-on-secondary-container font-bold">₹28,50,000</span>
+</td>
+</tr>
+<!-- Compliance Status -->
+<tr>
+<td class="py-2.5 px-3 font-semibold text-on-surface">Compliance State</td>
+<td class="py-2.5 px-3 bg-error-container/40">
+<span class="px-2 py-0.5 rounded bg-error text-on-error font-label-sm text-label-sm font-bold">EXPIRED</span>
+</td>
+<td class="py-2.5 px-3 bg-secondary-container/50">
+<span class="px-2 py-0.5 rounded bg-secondary text-on-secondary font-label-sm text-label-sm font-bold">COMPLIANT</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Cryptographic seal note -->
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm pt-1">
+<span class="flex items-center gap-1 text-secondary font-medium">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+                Verified &amp; Cryptographically Sealed
+              </span>
+<button class="text-primary hover:underline font-semibold flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-[15px]">file_download</span> Download PDF Proof
+              </button>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div></main></div></body></html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed":"#d1e4ff","secondary":"#006a63","secondary-fixed":"#9cf2e8","on-primary-container":"#95bff1","on-tertiary-fixed-variant":"#643f00","tertiary":"#4c2e00","on-primary-fixed-variant":"#184974","surface-container-highest":"#dce2f3","on-primary":"#ffffff","surface-container-high":"#e2e8f8","surface-container-lowest":"#ffffff","on-tertiary":"#ffffff","secondary-fixed-dim":"#80d5cb","on-surface-variant":"#42474f","surface-container-low":"#f0f3ff","outline-variant":"#c2c7d0","tertiary-container":"#6a4300","surface":"#f9f9ff","secondary-container":"#99efe5","outline":"#72777f","on-background":"#151c27","tertiary-fixed":"#ffddb5","background":"#f9f9ff","on-tertiary-fixed":"#2a1800","on-tertiary-container":"#e9b268","on-error":"#ffffff","error-container":"#ffdad6","error":"#ba1a1a","on-secondary-fixed":"#00201d","surface-tint":"#35618d","surface-dim":"#d3daea","on-surface":"#151c27","surface-container":"#e7eefe","on-error-container":"#93000a","on-primary-fixed":"#001d35","primary-fixed-dim":"#a0cafc","primary":"#00375e","inverse-on-surface":"#ebf1ff","on-secondary-container":"#006f67","tertiary-fixed-dim":"#f5bc72","surface-bright":"#f9f9ff","surface-variant":"#dce2f3","inverse-primary":"#a0cafc","inverse-surface":"#2a313d","on-secondary":"#ffffff","on-secondary-fixed-variant":"#00504a","primary-container":"#1f4e79"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","space-sm":"0.5rem","gutter":"1.5rem","margin":"1.5rem","space-xs":"0.25rem"},"fontFamily":{"headline-lg":["Inter"],"headline-md":["Inter"],"title-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"headline-sm":["Inter"]},"fontSize":{"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["16px",{"lineHeight":"24px","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between py-space-lg"><div class="flex flex-col"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm"><img alt="FleetDocs Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjd35Jq4-JYaoPfHkw6wlqCI1cr9tLoOVNzjmXEZFAT7Llg2GjG1GWJGnyvnQM2OcHaRGgIOqmlKHqjnZC9BMC9oAOF24HZz8E4VIV4RAghniSu2GGXCzR-ET5Ec_q7EEeyN2ERll3MBQQ-dDhZYGxBxxalt8O4EPC_yNrhf13N7zmKpLXNXxLYlpOvItljgaJgp0KUR1UprhB8X1StzxHPZtKrQnSD-hW8mSxyYtz"/><span class="font-title-lg text-title-lg text-primary">FleetDocs</span></div><nav class="flex flex-col gap-space-xs px-space-md" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-3">dashboard</span>Dashboard</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="vehicles" href="#"><span class="material-symbols-outlined mr-3">local_shipping</span>Vehicles</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="drivers" href="#"><span class="material-symbols-outlined mr-3">badge</span>Drivers</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="companies" href="#"><span class="material-symbols-outlined mr-3">business</span>Companies</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alerts" href="#"><span class="material-symbols-outlined mr-3">notifications_active</span>Alerts</a></nav></div><div class="px-space-md pt-space-md border-t border-outline-variant"><nav class="flex flex-col" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="flex items-center"><span class="material-symbols-outlined mr-3">settings</span>Settings</span><span class="px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Admin</span></a></nav></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 bg-surface-container-lowest border-b border-outline-variant z-40"><div class="h-16 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="FleetDocs Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjd35Jq4-JYaoPfHkw6wlqCI1cr9tLoOVNzjmXEZFAT7Llg2GjG1GWJGnyvnQM2OcHaRGgIOqmlKHqjnZC9BMC9oAOF24HZz8E4VIV4RAghniSu2GGXCzR-ET5Ec_q7EEeyN2ERll3MBQQ-dDhZYGxBxxalt8O4EPC_yNrhf13N7zmKpLXNXxLYlpOvItljgaJgp0KUR1UprhB8X1StzxHPZtKrQnSD-hW8mSxyYtz"/><span class="font-title-lg text-title-lg text-primary">FleetDocs</span></div><div class="flex-1 max-w-md relative"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface-container-low border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Search vehicles, drivers, or docs..." type="text"/></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center">4</span></button><button class="flex items-center gap-space-sm rounded-full focus:outline-none" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpD2TXiZTyztx6TONFAcO4fkBYWtmhMR-AKtybC96pEpVxcxqNQFQWBHh6kbxbRFeAbp6pVCgzsAadtDaNBVcRlzFOAK3R1E9BqFdNnZFpv946v46RZ85Jo_us0vAI4f1lM7qLJS5JNCkn778KKo-78DANNNryufojBloPuC2qrnmFWeK2WLSFALo9GACs9XvU3yo2IR5dJRVATFUG8p_lh_yUyM7_v8aNOqXBVLgJ"/><span class="material-symbols-outlined text-on-surface-variant">expand_more</span></button></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="p-margin flex flex-col gap-space-lg">
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<a class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-primary font-label-md text-label-md shadow-sm hover:bg-surface-container-low transition-colors" href="#">
+<span class="material-symbols-outlined text-label-lg">arrow_back</span>
+<span>Back to Drivers</span>
+</a>
+<div class="flex items-center gap-space-sm font-label-md text-label-md text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="#">Drivers</a>
+<span>/</span>
+<span class="text-on-surface font-semibold">Ramesh Patil</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-label-md" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Sarathi Verified</span>
+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Last updated: 14 Feb 2026</span>
+</div>
+</div>
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center gap-space-lg">
+<div class="w-16 h-16 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-md text-headline-md shrink-0 shadow-sm">
+          RP
+        </div>
+<div class="flex flex-col gap-space-sm min-w-0">
+<div class="flex flex-wrap items-center gap-space-md">
+<h1 class="font-headline-md text-headline-md text-on-surface">Ramesh Patil</h1>
+<span class="px-space-sm py-space-xs rounded bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">#DRV-619</span>
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-label-md" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Active</span>
+</span>
+</div>
+<div class="flex flex-wrap items-center gap-space-lg font-body-md text-body-md text-on-surface-variant">
+<a class="inline-flex items-center gap-space-xs text-primary hover:underline font-label-md text-label-md" href="tel:+919823011223">
+<span class="material-symbols-outlined text-label-lg">call</span>
+<span>+91 98230 11223</span>
+</a>
+<div class="inline-flex items-center gap-space-xs font-label-md text-label-md">
+<span class="material-symbols-outlined text-label-lg text-on-surface-variant">badge</span>
+<span>Licence No: <strong class="text-on-surface font-semibold">MH12 20180045123</strong></span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-md shrink-0">
+<button class="inline-flex items-center gap-space-sm px-space-md py-space-sm rounded-lg bg-surface-container-low text-primary font-label-lg text-label-lg hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">edit</span>
+<span>Edit</span>
+</button>
+<button class="inline-flex items-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:bg-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">add</span>
+<span>Upload Document</span>
+</button>
+</div>
+</section>
+<div class="flex items-center gap-space-lg bg-surface-container-lowest rounded-xl shadow-sm px-space-lg pt-space-sm overflow-x-auto" role="tablist">
+<button class="tab-btn pb-space-md pt-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors relative whitespace-nowrap" data-tab="overview" type="button">
+        Overview
+      </button>
+<button class="tab-btn pb-space-md pt-space-sm font-label-lg text-label-lg text-primary font-semibold relative whitespace-nowrap flex items-center gap-space-sm" data-tab="documents" type="button">
+<span>Documents</span>
+<span class="px-space-sm py-space-xs rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">5</span>
+<span class="tab-indicator absolute bottom-0 left-0 right-0 h-0.5 bg-primary-container rounded-full"></span>
+</button>
+<button class="tab-btn pb-space-md pt-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors relative whitespace-nowrap" data-tab="history" type="button">
+        History
+      </button>
+<button class="tab-btn pb-space-md pt-space-sm font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors relative whitespace-nowrap" data-tab="alerts" type="button">
+        Alerts
+      </button>
+</div>
+<div class="tab-panel flex flex-col gap-space-lg" id="tab-documents">
+<section class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex flex-wrap items-center gap-space-md">
+<h2 class="font-title-lg text-title-lg text-on-surface">Document Health</h2>
+<span class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-label-md" style="font-variation-settings: 'FILL' 1;">schedule</span>
+<span>Expiring Soon</span>
+</span>
+</div>
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-low text-secondary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-label-md">sync</span>
+<span>Sarathi Live Sync: Active (2 hrs ago)</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">4 of 5 Uploaded • 1 Expiring Soon</span>
+<span class="text-on-surface font-semibold">80%</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-500" style="width: 80%;"></div>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between gap-space-lg hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">directions_car</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Driving Licence</h3>
+</div>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-label-sm" style="font-variation-settings: 'FILL' 1;">warning</span>
+<span>Expires in 18d</span>
+</span>
+</div>
+<div class="flex flex-col gap-space-sm bg-surface-container-low rounded-lg p-space-md">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Expiry Date</span>
+<span class="text-on-surface font-semibold">28 Apr 2026</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">DL No</span>
+<span class="text-on-surface font-semibold">MH12 20180045123</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Class</span>
+<span class="text-on-surface font-semibold">LMV-TR / HGV</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="flex-1 inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-tertiary-container text-on-tertiary font-label-md text-label-md hover:bg-tertiary transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">autorenew</span>
+<span>Renew</span>
+</button>
+<button class="flex-1 inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low text-primary font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">visibility</span>
+<span>View</span>
+</button>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between gap-space-lg hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">medical_services</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Medical Fitness</h3>
+</div>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-label-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Valid</span>
+</span>
+</div>
+<div class="flex flex-col gap-space-sm bg-surface-container-low rounded-lg p-space-md">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Expiry Date</span>
+<span class="text-on-surface font-semibold">14 Nov 2026</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Clinic</span>
+<span class="text-on-surface font-semibold truncate ml-space-sm">Pune Civil Hospital</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="flex-1 inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low text-primary font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">visibility</span>
+<span>View</span>
+</button>
+<button class="flex-1 inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">autorenew</span>
+<span>Renew</span>
+</button>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between gap-space-lg hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">local_police</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Police Verification</h3>
+</div>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-label-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Valid</span>
+</span>
+</div>
+<div class="flex flex-col gap-space-sm bg-surface-container-low rounded-lg p-space-md">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Expiry Date</span>
+<span class="text-on-surface font-semibold">20 Jan 2027</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Station</span>
+<span class="text-on-surface font-semibold truncate ml-space-sm">Nigdi Police Station, Pune</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="flex-1 inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low text-primary font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">visibility</span>
+<span>View</span>
+</button>
+<button class="flex-1 inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">autorenew</span>
+<span>Renew</span>
+</button>
+</div>
+</article>
+<article class="bg-surface-container-lowest rounded-xl shadow-sm p-space-lg flex flex-col justify-between gap-space-lg hover:shadow-md transition-shadow">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">school</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Training Certificate</h3>
+</div>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-label-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Valid</span>
+</span>
+</div>
+<div class="flex flex-col gap-space-sm bg-surface-container-low rounded-lg p-space-md">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Expiry Date</span>
+<span class="text-on-surface font-semibold">05 Aug 2026</span>
+</div>
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Course</span>
+<span class="text-on-surface font-semibold truncate ml-space-sm">Defensive &amp; Hazmat Driving</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="flex-1 inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low text-primary font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">visibility</span>
+<span>View</span>
+</button>
+<button class="flex-1 inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">autorenew</span>
+<span>Renew</span>
+</button>
+</div>
+</article>
+<article class="bg-surface-container-low outline-dashed outline-2 outline-outline-variant rounded-xl p-space-lg flex flex-col justify-between gap-space-lg">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest text-on-surface-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">upload_file</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Other</h3>
+</div>
+<span class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-label-sm">do_not_disturb_on</span>
+<span>Not uploaded</span>
+</span>
+</div>
+<div class="flex flex-col gap-space-sm bg-surface-container-lowest rounded-lg p-space-md">
+<div class="flex items-center justify-between font-label-md text-label-md">
+<span class="text-on-surface-variant">Expiry Date</span>
+<span class="text-on-surface font-semibold">—</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Upload any additional endorsements, ID proofs, or state permits.
+              </p>
+</div>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-sm hover:bg-primary transition-colors" type="button">
+<span class="material-symbols-outlined text-label-lg">cloud_upload</span>
+<span>Upload</span>
+</button>
+</article>
+</section>
+</div>
+<div class="tab-panel hidden bg-surface-container-lowest rounded-xl shadow-sm p-space-lg" id="tab-overview">
+<p class="font-body-md text-body-md text-on-surface-variant">Driver overview, assigned vehicle history, and contact details for Ramesh Patil.</p>
+</div>
+<div class="tab-panel hidden bg-surface-container-lowest rounded-xl shadow-sm p-space-lg" id="tab-history">
+<p class="font-body-md text-body-md text-on-surface-variant">Audit log of document uploads, Sarathi syncs, and renewals.</p>
+</div>
+<div class="tab-panel hidden bg-surface-container-lowest rounded-xl shadow-sm p-space-lg" id="tab-alerts">
+<p class="font-body-md text-body-md text-on-surface-variant">Active compliance alerts: Driving Licence expires in 18 days (28 Apr 2026).</p>
+</div>
+</div>
+</div>
+<script>
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = btn.getAttribute('data-tab');
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.remove('text-primary', 'font-semibold');
+        b.classList.add('text-on-surface-variant');
+        const ind = b.querySelector('.tab-indicator');
+        if (ind) ind.remove();
+      });
+      btn.classList.remove('text-on-surface-variant');
+      btn.classList.add('text-primary', 'font-semibold');
+      const indicator = document.createElement('span');
+      indicator.className = 'tab-indicator absolute bottom-0 left-0 right-0 h-0.5 bg-primary-container rounded-full';
+      btn.appendChild(indicator);
+
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.add('hidden');
+      });
+      const activePanel = document.getElementById('tab-' + target);
+      if (activePanel) activePanel.classList.remove('hidden');
+    });
+  });
+</script></main></div></body></html>

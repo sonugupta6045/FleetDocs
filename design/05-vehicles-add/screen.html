@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed":"#d1e4ff","secondary":"#006a63","secondary-fixed":"#9cf2e8","on-primary-container":"#95bff1","on-tertiary-fixed-variant":"#643f00","tertiary":"#4c2e00","on-primary-fixed-variant":"#184974","surface-container-highest":"#dce2f3","on-primary":"#ffffff","surface-container-high":"#e2e8f8","surface-container-lowest":"#ffffff","on-tertiary":"#ffffff","secondary-fixed-dim":"#80d5cb","on-surface-variant":"#42474f","surface-container-low":"#f0f3ff","outline-variant":"#c2c7d0","tertiary-container":"#6a4300","surface":"#f9f9ff","secondary-container":"#99efe5","outline":"#72777f","on-background":"#151c27","tertiary-fixed":"#ffddb5","background":"#f9f9ff","on-tertiary-fixed":"#2a1800","on-tertiary-container":"#e9b268","on-error":"#ffffff","error-container":"#ffdad6","error":"#ba1a1a","on-secondary-fixed":"#00201d","surface-tint":"#35618d","surface-dim":"#d3daea","on-surface":"#151c27","surface-container":"#e7eefe","on-error-container":"#93000a","on-primary-fixed":"#001d35","primary-fixed-dim":"#a0cafc","primary":"#00375e","inverse-on-surface":"#ebf1ff","on-secondary-container":"#006f67","tertiary-fixed-dim":"#f5bc72","surface-bright":"#f9f9ff","surface-variant":"#dce2f3","inverse-primary":"#a0cafc","inverse-surface":"#2a313d","on-secondary":"#ffffff","on-secondary-fixed-variant":"#00504a","primary-container":"#1f4e79"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","space-sm":"0.5rem","gutter":"1.5rem","margin":"1.5rem","space-xs":"0.25rem"},"fontFamily":{"headline-lg":["Inter"],"headline-md":["Inter"],"title-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"headline-sm":["Inter"]},"fontSize":{"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["16px",{"lineHeight":"24px","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between py-space-lg"><div class="flex flex-col"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm"><img alt="FleetDocs Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjd35Jq4-JYaoPfHkw6wlqCI1cr9tLoOVNzjmXEZFAT7Llg2GjG1GWJGnyvnQM2OcHaRGgIOqmlKHqjnZC9BMC9oAOF24HZz8E4VIV4RAghniSu2GGXCzR-ET5Ec_q7EEeyN2ERll3MBQQ-dDhZYGxBxxalt8O4EPC_yNrhf13N7zmKpLXNXxLYlpOvItljgaJgp0KUR1UprhB8X1StzxHPZtKrQnSD-hW8mSxyYtz"/><span class="font-title-lg text-title-lg text-primary">FleetDocs</span></div><nav class="flex flex-col gap-space-xs px-space-md" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-3">dashboard</span>Dashboard</a><a aria-current="page" class="flex items-center px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-bold" data-path="vehicles" href="#"><span class="material-symbols-outlined mr-3">local_shipping</span>Vehicles</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="drivers" href="#"><span class="material-symbols-outlined mr-3">badge</span>Drivers</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="companies" href="#"><span class="material-symbols-outlined mr-3">business</span>Companies</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="alerts" href="#"><span class="material-symbols-outlined mr-3">notifications_active</span>Alerts</a></nav></div><div class="px-space-md pt-space-md border-t border-outline-variant"><nav class="flex flex-col" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="flex items-center"><span class="material-symbols-outlined mr-3">settings</span>Settings</span><span class="px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Admin</span></a></nav></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 bg-surface-container-lowest border-b border-outline-variant z-40"><div class="h-16 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="FleetDocs Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjd35Jq4-JYaoPfHkw6wlqCI1cr9tLoOVNzjmXEZFAT7Llg2GjG1GWJGnyvnQM2OcHaRGgIOqmlKHqjnZC9BMC9oAOF24HZz8E4VIV4RAghniSu2GGXCzR-ET5Ec_q7EEeyN2ERll3MBQQ-dDhZYGxBxxalt8O4EPC_yNrhf13N7zmKpLXNXxLYlpOvItljgaJgp0KUR1UprhB8X1StzxHPZtKrQnSD-hW8mSxyYtz"/><span class="font-title-lg text-title-lg text-primary">FleetDocs</span></div><div class="flex-1 max-w-md relative"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface-container-low border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Search vehicles, drivers, or docs..." type="text"/></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center">4</span></button><button class="flex items-center gap-space-sm rounded-full focus:outline-none" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpD2TXiZTyztx6TONFAcO4fkBYWtmhMR-AKtybC96pEpVxcxqNQFQWBHh6kbxbRFeAbp6pVCgzsAadtDaNBVcRlzFOAK3R1E9BqFdNnZFpv946v46RZ85Jo_us0vAI4f1lM7qLJS5JNCkn778KKo-78DANNNryufojBloPuC2qrnmFWeK2WLSFALo9GACs9XvU3yo2IR5dJRVATFUG8p_lh_yUyM7_v8aNOqXBVLgJ"/><span class="material-symbols-outlined text-on-surface-variant">expand_more</span></button></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full relative min-h-[calc(100vh-4rem)]">
+<!-- Underlying Vehicles List Page (Contextual Backdrop) -->
+<div class="w-full p-gutter flex flex-col gap-space-lg select-none pointer-events-none filter blur-[1px] opacity-60">
+<!-- Top Action Bar -->
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface">Vehicle Fleet</span>
+<span class="font-body-md text-body-md text-on-surface-variant">Manage registration, VAHAN permits &amp; fitness certificates</span>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-lowest shadow-sm text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+          Export Report
+        </button>
+<button class="flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-md">
+<span class="material-symbols-outlined text-[18px]">add</span>
+          Add Vehicle
+        </button>
+</div>
+</div>
+<!-- Metric Bento Strip -->
+<div class="grid grid-cols-4 gap-gutter">
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col justify-between">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-label-md text-label-md">Total Vehicles</span>
+<span class="material-symbols-outlined text-primary">local_shipping</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface">38</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">100% On-road</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col justify-between">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-label-md text-label-md">Expiring in 15d</span>
+<span class="material-symbols-outlined text-tertiary-container">schedule</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-tertiary-container">5</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">National Permits</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col justify-between">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-label-md text-label-md">Critical Overdue</span>
+<span class="material-symbols-outlined text-error">crisis_alert</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-error">2</span>
+<span class="font-label-sm text-label-sm text-error font-semibold">PUC &amp; Fitness</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col justify-between">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span class="font-label-md text-label-md">VAHAN Synced</span>
+<span class="material-symbols-outlined text-secondary">verified_user</span>
+</div>
+<div class="mt-space-md flex items-baseline gap-space-sm">
+<span class="font-headline-lg text-headline-lg text-on-surface">36</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Auto-updating</span>
+</div>
+</div>
+</div>
+<!-- Mock Fleet Table -->
+<div class="w-full bg-surface-container-lowest rounded-lg shadow-sm overflow-hidden">
+<div class="p-space-md flex items-center justify-between bg-surface-container-low">
+<div class="flex items-center gap-space-md">
+<span class="font-title-lg text-title-lg text-on-surface">Fleet Directory</span>
+<span class="px-space-sm py-space-xs rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">38 registered</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="w-64 h-9 bg-surface-container-lowest rounded-lg px-3 flex items-center text-on-surface-variant font-body-md text-body-md shadow-sm">
+<span class="material-symbols-outlined text-[18px] mr-2">search</span> Filter reg number...
+          </div>
+</div>
+</div>
+<div class="p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between py-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary font-bold">
+<span class="material-symbols-outlined">front_loader</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold tracking-wider">MH 12 Q 9821</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">BharatBenz 3528C Heavy Hauler • 24.0 T</span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-label-sm font-label-sm bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Valid
+            </span>
+<span class="font-label-md text-label-md text-on-surface-variant">Pune Hub</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary font-bold">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold tracking-wider">KA 01 AJ 4402</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tata LPT 1918 Cowl • 12.5 T</span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-label-sm font-label-sm bg-error-container text-on-error-container">
+<span class="material-symbols-outlined text-[14px]">error</span> Expired PUC
+            </span>
+<span class="font-label-md text-label-md text-on-surface-variant">Hosur Yard</span>
+</div>
+</div>
+<div class="flex items-center justify-between py-space-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-primary font-bold">
+<span class="material-symbols-outlined">local_shipping</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold tracking-wider">GJ 06 AX 1989</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Eicher Pro 3015 • 10.2 T</span>
+</div>
+</div>
+<div class="flex items-center gap-space-lg">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-label-sm font-label-sm bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Valid
+            </span>
+<span class="font-label-md text-label-md text-on-surface-variant">Surat Outpost</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Slide-Over Drawer Overlay Backdrop -->
+<div class="fixed inset-0 top-16 left-64 bg-inverse-surface/45 backdrop-blur-[2px] z-50 flex justify-end transition-opacity duration-300">
+<!-- Drawer Panel Container -->
+<div class="w-full max-w-[540px] h-[calc(100vh-4rem)] bg-surface-container-lowest shadow-2xl flex flex-col relative z-60 animate-in slide-in-from-right duration-200">
+<!-- Drawer Header -->
+<div class="px-space-xl py-space-lg bg-surface-container-lowest shadow-sm flex items-start justify-between flex-shrink-0">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[24px]">rv_hookup</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Add Vehicle</h2>
+</div>
+<p class="mt-1 font-body-md text-body-md text-on-surface-variant">
+            Enter registration details to track compliance documents
+          </p>
+</div>
+<button aria-label="Close modal" class="p-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" id="closeDrawerBtn" type="button">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+</div>
+<!-- Scrollable Form Body -->
+<form class="flex-1 overflow-y-auto px-space-xl py-space-lg flex flex-col gap-space-lg" id="vehicleForm" onsubmit="event.preventDefault()">
+<!-- VAHAN Sync Announcement / Fast Feature Pill -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex gap-space-sm items-start">
+<div class="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">bolt</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Parivahan / VAHAN Sync</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Auto-populate fitness, permit expiry, and engine specs directly from mParivahan</span>
+</div>
+</div>
+<label class="relative inline-flex items-center cursor-pointer flex-shrink-0 mt-1">
+<input checked="" class="sr-only peer" id="vahanToggle" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-surface-container-lowest after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-secondary"></div>
+</label>
+</div>
+<!-- Field 1: Vehicle Registration Number (WITH INLINE ERROR) -->
+<div class="flex flex-col">
+<div class="flex items-center justify-between mb-1.5">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1 font-semibold" for="vehicleReg">
+              Vehicle Number <span class="text-error font-bold">*</span>
+</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Indian RTO Format</span>
+</div>
+<!-- Input with Error Highlight (Red outline color token + icon) -->
+<div class="relative flex items-center">
+<div class="absolute left-3.5 flex items-center pointer-events-none text-on-surface-variant">
+<span class="font-label-sm text-label-sm tracking-tighter px-1.5 py-0.5 rounded bg-surface-container text-on-surface-variant font-bold">IND</span>
+</div>
+<input aria-describedby="regErrorMsg" aria-invalid="true" class="w-full pl-14 pr-11 py-2.5 rounded-lg bg-error-container/20 text-on-surface font-headline-sm text-headline-sm uppercase tracking-wider shadow-sm focus:outline-none focus:ring-2 focus:ring-error transition-all" id="vehicleReg" style="outline: 2px solid #ba1a1a;" type="text" value="MH 12 AB 1234"/>
+<div class="absolute right-3.5 flex items-center pointer-events-none text-error">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">error</span>
+</div>
+</div>
+<!-- Inline Error Banner / Message -->
+<div class="mt-2 flex items-center gap-1.5 text-error" id="regErrorMsg">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+<span class="font-label-sm text-label-sm font-semibold">This vehicle already exists in your fleet registry</span>
+</div>
+</div>
+<!-- Field 2: Vehicle Type Dropdown Select -->
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface mb-1.5 flex items-center gap-1 font-semibold" for="vehicleType">
+            Vehicle Type <span class="text-error font-bold">*</span>
+</label>
+<div class="relative flex items-center">
+<select class="w-full px-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-sm appearance-none focus:outline-none focus:ring-2 focus:ring-secondary transition-all cursor-pointer" id="vehicleType">
+<option selected="" value="Truck">Truck (Multi-Axle / HGV)</option>
+<option value="Tanker">Tanker (Petroleum / Chemical / Water)</option>
+<option value="Mini truck">Mini Truck (LCV / Pick-up)</option>
+<option value="Trailer">Trailer (Semi-articulated)</option>
+<option value="Car">Car / Operational Taxi</option>
+<option value="Other">Other Specialized Equipment</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 pointer-events-none text-on-surface-variant text-[22px]">
+              unfold_more
+            </span>
+</div>
+</div>
+<!-- Field 3: Make and Model (Optional) -->
+<div class="flex flex-col">
+<div class="flex items-center justify-between mb-1.5">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="makeModel">
+              Make &amp; Model
+            </label>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Optional</span>
+</div>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-[20px]">directions_car</span>
+<input class="w-full pl-11 pr-3.5 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant font-body-md text-body-md shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="makeModel" placeholder="e.g. Tata LPT 1613 or BharatBenz 2823C" type="text"/>
+</div>
+</div>
+<!-- Field 4: Payload Capacity in Tons -->
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface mb-1.5 flex items-center gap-1 font-semibold" for="payload">
+            Payload Capacity (GVW / Net Tons)
+          </label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-[20px]">weight</span>
+<input class="w-full pl-11 pr-14 py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="payload" placeholder="0.0" step="0.1" type="number" value="9.5"/>
+<div class="absolute right-2 px-2.5 py-1 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-bold pointer-events-none">
+              T
+            </div>
+</div>
+<span class="mt-1 font-label-sm text-label-sm text-on-surface-variant">
+            Required for national goods carrier permit calculations and axle tax
+          </span>
+</div>
+<!-- Field 5: Vehicle Status (Pill Radios) -->
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface mb-2 font-semibold">
+            Vehicle Status
+          </label>
+<div class="grid grid-cols-3 gap-space-sm p-1 rounded-lg bg-surface-container-low" role="radiogroup">
+<!-- Active Option -->
+<label class="cursor-pointer relative">
+<input checked="" class="peer sr-only" name="vehicleStatus" type="radio" value="active"/>
+<div class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg text-on-surface-variant font-label-md text-label-md transition-all peer-checked:bg-surface-container-lowest peer-checked:text-secondary peer-checked:shadow-sm peer-checked:font-bold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+                Active
+              </div>
+</label>
+<!-- Inactive Option -->
+<label class="cursor-pointer relative">
+<input class="peer sr-only" name="vehicleStatus" type="radio" value="inactive"/>
+<div class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg text-on-surface-variant font-label-md text-label-md transition-all peer-checked:bg-surface-container-lowest peer-checked:text-on-surface peer-checked:shadow-sm peer-checked:font-bold">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+                Inactive
+              </div>
+</label>
+<!-- Sold Option -->
+<label class="cursor-pointer relative">
+<input class="peer sr-only" name="vehicleStatus" type="radio" value="sold"/>
+<div class="flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg text-on-surface-variant font-label-md text-label-md transition-all peer-checked:bg-surface-container-lowest peer-checked:text-error peer-checked:shadow-sm peer-checked:font-bold">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+                Sold
+              </div>
+</label>
+</div>
+</div>
+<!-- Field 6: Indian Compliance Fleet Extras (Depot & Fastag) -->
+<div class="grid grid-cols-2 gap-space-md">
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface mb-1.5 font-semibold" for="depotSelect">
+              Assigned Depot
+            </label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[18px]">location_on</span>
+<input class="w-full pl-9 pr-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all" id="depotSelect" type="text" value="Pune Central"/>
+</div>
+</div>
+<div class="flex flex-col">
+<label class="font-label-md text-label-md text-on-surface mb-1.5 font-semibold" for="chassis5">
+              Chassis (Last 5)
+            </label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-on-surface-variant text-[18px]">tag</span>
+<input class="w-full pl-9 pr-3 py-2 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md uppercase shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary transition-all tracking-wider" id="chassis5" maxlength="5" placeholder="49102" type="text" value="78942"/>
+</div>
+</div>
+</div>
+<!-- Help Callout for Fleet Owners -->
+<div class="p-space-md rounded-lg bg-surface-container-high/60 flex items-start gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-[20px] flex-shrink-0 mt-0.5">info</span>
+<p class="font-label-sm text-label-sm leading-relaxed">
+            After registering the vehicle, you will be prompted to upload or link the <strong>Fitness Certificate</strong>, <strong>National Goods Permit (Form 48)</strong>, and <strong>Comprehensive Insurance Policy</strong>.
+          </p>
+</div>
+</form>
+<!-- Sticky Footer Actions -->
+<div class="px-space-xl py-space-md bg-surface-container-lowest shadow-[0_-4px_12px_rgba(17,24,39,0.05)] flex items-center justify-end gap-space-md flex-shrink-0">
+<button class="px-space-lg py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-high transition-colors" id="cancelDrawerBtn" type="button">
+          Cancel
+        </button>
+<button class="flex items-center gap-space-sm px-space-xl py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md shadow-md hover:opacity-95 active:scale-[0.99] transition-all" id="submitVehicleBtn" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+          Save vehicle
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple micro-interactions for demonstration
+  const regInput = document.getElementById('vehicleReg');
+  const errorMsg = document.getElementById('regErrorMsg');
+  const cancelBtn = document.getElementById('cancelDrawerBtn');
+  const closeBtn = document.getElementById('closeDrawerBtn');
+
+  if (regInput && errorMsg) {
+    regInput.addEventListener('input', (e) => {
+      // If user alters the prefilled conflicting number, clear the inline error state dynamically
+      if (e.target.value.trim().toUpperCase() !== 'MH 12 AB 1234') {
+        regInput.style.outline = 'none';
+        regInput.classList.remove('bg-error-container/20');
+        regInput.classList.add('bg-surface-container-lowest');
+        errorMsg.classList.add('hidden');
+      } else {
+        regInput.style.outline = '2px solid #ba1a1a';
+        regInput.classList.add('bg-error-container/20');
+        regInput.classList.remove('bg-surface-container-lowest');
+        errorMsg.classList.remove('hidden');
+      }
+    });
+  }
+
+  const dismiss = () => {
+    alert("In standard workflow, this cancels draft edits and dismisses the slide-over drawer.");
+  };
+
+  if (cancelBtn) cancelBtn.addEventListener('click', dismiss);
+  if (closeBtn) closeBtn.addEventListener('click', dismiss);
+</script></main></div>
+</body></html>

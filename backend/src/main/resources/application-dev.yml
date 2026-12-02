@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/fleetdocs}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD:sonu}
+
+app:
+  seed:
+    admin-email: ${SEED_ADMIN_EMAIL:sonugupta9284@gmail.com}
+    admin-password: ${SEED_ADMIN_PASSWORD:12345678}
+    user-email: ${SEED_USER_EMAIL:sonugupta928431@gmail.com}
+    user-password: ${SEED_USER_PASSWORD:12345678}

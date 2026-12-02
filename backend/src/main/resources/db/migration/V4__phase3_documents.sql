@@ -1,0 +1,11 @@
+ALTER TABLE document
+    ADD COLUMN label VARCHAR(255),
+    ADD COLUMN no_expiry BOOLEAN NOT NULL DEFAULT FALSE;
+
+ALTER TABLE document_version
+    ADD COLUMN doc_number VARCHAR(128),
+    ALTER COLUMN file_key DROP NOT NULL,
+    ALTER COLUMN file_name DROP NOT NULL,
+    ALTER COLUMN content_type DROP NOT NULL,
+    ALTER COLUMN file_size_bytes DROP NOT NULL,
+    ALTER COLUMN sha256_hash DROP NOT NULL;

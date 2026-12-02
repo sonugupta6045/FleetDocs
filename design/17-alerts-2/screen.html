@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed":"#d1e4ff","secondary":"#006a63","secondary-fixed":"#9cf2e8","on-primary-container":"#95bff1","on-tertiary-fixed-variant":"#643f00","tertiary":"#4c2e00","on-primary-fixed-variant":"#184974","surface-container-highest":"#dce2f3","on-primary":"#ffffff","surface-container-high":"#e2e8f8","surface-container-lowest":"#ffffff","on-tertiary":"#ffffff","secondary-fixed-dim":"#80d5cb","on-surface-variant":"#42474f","surface-container-low":"#f0f3ff","outline-variant":"#c2c7d0","tertiary-container":"#6a4300","surface":"#f9f9ff","secondary-container":"#99efe5","outline":"#72777f","on-background":"#151c27","tertiary-fixed":"#ffddb5","background":"#f9f9ff","on-tertiary-fixed":"#2a1800","on-tertiary-container":"#e9b268","on-error":"#ffffff","error-container":"#ffdad6","error":"#ba1a1a","on-secondary-fixed":"#00201d","surface-tint":"#35618d","surface-dim":"#d3daea","on-surface":"#151c27","surface-container":"#e7eefe","on-error-container":"#93000a","on-primary-fixed":"#001d35","primary-fixed-dim":"#a0cafc","primary":"#00375e","inverse-on-surface":"#ebf1ff","on-secondary-container":"#006f67","tertiary-fixed-dim":"#f5bc72","surface-bright":"#f9f9ff","surface-variant":"#dce2f3","inverse-primary":"#a0cafc","inverse-surface":"#2a313d","on-secondary":"#ffffff","on-secondary-fixed-variant":"#00504a","primary-container":"#1f4e79"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-lg":"1.5rem","space-xl":"2rem","space-md":"1rem","space-sm":"0.5rem","gutter":"1.5rem","margin":"1.5rem","space-xs":"0.25rem"},"fontFamily":{"headline-lg":["Inter"],"headline-md":["Inter"],"title-lg":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"label-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"headline-sm":["Inter"]},"fontSize":{"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.015em","fontWeight":"600"}],"title-lg":["18px",{"lineHeight":"26px","fontWeight":"600"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["16px",{"lineHeight":"24px","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","fontWeight":"500"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest border-r border-outline-variant z-50 flex flex-col justify-between py-space-lg"><div class="flex flex-col"><div class="px-space-lg mb-space-xl flex items-center gap-space-sm"><img alt="FleetDocs Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjd35Jq4-JYaoPfHkw6wlqCI1cr9tLoOVNzjmXEZFAT7Llg2GjG1GWJGnyvnQM2OcHaRGgIOqmlKHqjnZC9BMC9oAOF24HZz8E4VIV4RAghniSu2GGXCzR-ET5Ec_q7EEeyN2ERll3MBQQ-dDhZYGxBxxalt8O4EPC_yNrhf13N7zmKpLXNXxLYlpOvItljgaJgp0KUR1UprhB8X1StzxHPZtKrQnSD-hW8mSxyYtz"/><span class="font-title-lg text-title-lg text-primary">FleetDocs</span></div><nav class="flex flex-col gap-space-xs px-space-md" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-3">dashboard</span>Dashboard</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="vehicles" href="#"><span class="material-symbols-outlined mr-3">local_shipping</span>Vehicles</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="drivers" href="#"><span class="material-symbols-outlined mr-3">badge</span>Drivers</a><a class="flex items-center px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="companies" href="#"><span class="material-symbols-outlined mr-3">business</span>Companies</a><a aria-current="page" class="flex items-center px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-bold" data-path="alerts" href="#"><span class="material-symbols-outlined mr-3">notifications_active</span>Alerts</a></nav></div><div class="px-space-md pt-space-md border-t border-outline-variant"><nav class="flex flex-col" data-active-classes="bg-primary-container text-on-primary-container font-bold"><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="flex items-center"><span class="material-symbols-outlined mr-3">settings</span>Settings</span><span class="px-space-sm py-space-xs rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Admin</span></a></nav></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 bg-surface-container-lowest border-b border-outline-variant z-40"><div class="h-16 w-full px-margin flex items-center justify-between gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="FleetDocs Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjd35Jq4-JYaoPfHkw6wlqCI1cr9tLoOVNzjmXEZFAT7Llg2GjG1GWJGnyvnQM2OcHaRGgIOqmlKHqjnZC9BMC9oAOF24HZz8E4VIV4RAghniSu2GGXCzR-ET5Ec_q7EEeyN2ERll3MBQQ-dDhZYGxBxxalt8O4EPC_yNrhf13N7zmKpLXNXxLYlpOvItljgaJgp0KUR1UprhB8X1StzxHPZtKrQnSD-hW8mSxyYtz"/><span class="font-title-lg text-title-lg text-primary">FleetDocs</span></div><div class="flex-1 max-w-md relative"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span><input class="w-full pl-10 pr-space-md py-space-sm bg-surface-container-low border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Search vehicles, drivers, or docs..." type="text"/></div><div class="flex items-center gap-space-lg"><button class="relative p-space-xs text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined">notifications</span><span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-error text-on-error font-label-sm text-label-sm flex items-center justify-center">4</span></button><button class="flex items-center gap-space-sm rounded-full focus:outline-none" type="button"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpD2TXiZTyztx6TONFAcO4fkBYWtmhMR-AKtybC96pEpVxcxqNQFQWBHh6kbxbRFeAbp6pVCgzsAadtDaNBVcRlzFOAK3R1E9BqFdNnZFpv946v46RZ85Jo_us0vAI4f1lM7qLJS5JNCkn778KKo-78DANNNryufojBloPuC2qrnmFWeK2WLSFALo9GACs9XvU3yo2IR5dJRVATFUG8p_lh_yUyM7_v8aNOqXBVLgJ"/><span class="material-symbols-outlined text-on-surface-variant">expand_more</span></button></div></div></header><main class="relative pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Subtle Ambient Header Underlay -->
+<div class="w-full bg-gradient-to-b from-surface-container-high/60 via-surface/40 to-surface px-margin pt-space-lg pb-space-xl">
+<!-- Top Scheduler Health & Automation Monitor Banner -->
+<section class="w-full mb-space-lg">
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-space-md flex flex-wrap items-center justify-between gap-space-md">
+<!-- Left: Status Indicator & Heartbeat -->
+<div class="flex items-center gap-space-md min-w-0">
+<div class="relative flex items-center justify-center w-10 h-10 rounded-lg bg-secondary-container/40 shrink-0">
+<span class="absolute inline-flex h-3 w-3 rounded-full bg-secondary opacity-75 animate-ping"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-sm flex-wrap">
+<span class="font-label-lg text-label-lg text-on-surface">Automated Compliance Scheduler Healthy</span>
+<span class="inline-flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">sync</span>
+                Every 30 mins
+              </span>
+<!-- Toggle-able Alert State Preview Indicator -->
+<span class="hidden group-hover:inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                Fallback: 2h trigger active
+              </span>
+</div>
+<div class="flex items-center gap-space-md text-on-surface-variant font-label-md text-label-md mt-0.5 flex-wrap">
+<span>Last run: <strong class="text-on-surface font-semibold">01 Dec 2026, 10:00 AM IST</strong></span>
+<span class="text-outline-variant">•</span>
+<span>Next execution: <span class="text-primary font-medium">in 14 mins</span></span>
+<span class="text-outline-variant">•</span>
+<span>Monitored items: <strong class="text-on-surface font-semibold">128 compliance certificates</strong></span>
+</div>
+</div>
+</div>
+<!-- Right: Actions & Secondary States -->
+<div class="flex items-center gap-space-sm ml-auto">
+<div class="hidden xl:flex flex-col items-end mr-space-xs text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Queue Processor</span>
+<span class="font-label-md text-label-md text-secondary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span> 0 Pending in pipe
+            </span>
+</div>
+<button class="group inline-flex items-center gap-space-xs px-space-md py-space-sm bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-md text-label-md rounded-lg transition-all shadow-sm active:scale-95" id="manualRunBtn" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary group-hover:rotate-180 transition-transform duration-500" id="syncIcon">autorenew</span>
+<span>Trigger Manual Run</span>
+</button>
+<a class="p-space-xs text-on-surface-variant hover:text-primary rounded-lg hover:bg-surface-container-high transition-colors" href="#" title="Scheduler Configuration">
+<span class="material-symbols-outlined">tune</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Page Title & Primary Operational Metrics -->
+<header class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg mb-space-lg">
+<div>
+<div class="flex items-center gap-space-sm mb-1">
+<span class="px-space-xs py-0.5 rounded bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm uppercase tracking-wider">Regulatory Radar</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">India Commercial Transport (CMVR 1989)</span>
+</div>
+<div class="flex items-center gap-space-md">
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Compliance Alerts &amp; Reminders</h1>
+<span class="inline-flex items-center px-space-sm py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md font-semibold">
+            24 Total Alerts
+          </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+          Automated multi-channel expiration warnings across your fleet, drivers, and commercial operating entities.
+        </p>
+</div>
+<!-- Quick Action Buttons -->
+<div class="flex items-center gap-space-sm">
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm bg-surface-container-lowest text-on-surface font-label-md text-label-md rounded-lg shadow-sm hover:bg-surface-container-low transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+          Export Report
+        </button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm bg-primary text-on-primary font-label-md text-label-md rounded-lg shadow-sm hover:bg-primary-container hover:text-on-primary-container transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">add_alert</span>
+          New Custom Alert
+        </button>
+</div>
+</header>
+<!-- Key Metric Summary Cards -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md mb-space-xl">
+<!-- Card 1: Critical / Overdue -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-md text-label-md text-on-surface-variant">Overdue / Critical</span>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-headline-lg text-headline-lg text-error">02</span>
+<span class="font-label-sm text-label-sm text-error font-medium">Violations</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined">error</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="text-error font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">gavel</span> Impoundment Risk
+          </span>
+<span class="text-on-surface-variant">Immediate action req.</span>
+</div>
+</div>
+<!-- Card 2: Upcoming in 7 Days -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-md text-label-md text-on-surface-variant">Expiring in 7 Days</span>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-headline-lg text-headline-lg text-tertiary-container">05</span>
+<span class="font-label-sm text-label-sm text-tertiary font-medium">Urgent</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined">alarm</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-on-surface-variant">Tata Signa &amp; Leyland fleet</span>
+<span class="text-tertiary font-semibold">3 In-app • 2 Email</span>
+</div>
+</div>
+<!-- Card 3: Dispatched Today -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-md text-label-md text-on-surface-variant">Dispatched Today</span>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-headline-lg text-headline-lg text-secondary">14</span>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Delivered</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined">mark_email_read</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span>Delivery success rate</span>
+<span class="text-secondary font-semibold">93.3% successful</span>
+</div>
+</div>
+<!-- Card 4: Delivery Failures -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-sm transition-all hover:shadow-md">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-md text-label-md text-on-surface-variant">Delivery Failures</span>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-headline-lg text-headline-lg text-error">01</span>
+<span class="font-label-sm text-label-sm text-error font-medium">Bounced</span>
+</div>
+</div>
+<div class="w-10 h-10 rounded-lg bg-surface-container-high text-error flex items-center justify-center">
+<span class="material-symbols-outlined">unsubscribe</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="text-error font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">refresh</span> Retry Available
+          </span>
+<span class="text-on-surface-variant">rajesh@sailogistics.in</span>
+</div>
+</div>
+</section>
+<!-- Main Table Container Card -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden flex flex-col">
+<!-- Tabs & Search/Filter Header Toolbar -->
+<div class="p-space-md bg-surface-container-lowest flex flex-col gap-space-md">
+<!-- Tab Navigation & Quick Counts -->
+<div class="flex items-center justify-between flex-wrap gap-space-md">
+<div class="inline-flex p-1 bg-surface-container-low rounded-lg">
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded font-label-md text-label-md font-semibold bg-surface-container-lowest text-primary shadow-sm transition-all" id="tabUpcoming" type="button">
+<span class="material-symbols-outlined text-[18px]">schedule_send</span>
+<span>Upcoming</span>
+<span class="ml-1 px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm">8</span>
+</button>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all" id="tabHistory" type="button">
+<span class="material-symbols-outlined text-[18px]">history</span>
+<span>History &amp; Receipts</span>
+<span class="ml-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">142</span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span>All notices verified under Motor Vehicles Rules &amp; RTO Maharashtra</span>
+</div>
+</div>
+<!-- Filter Controls Bar -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-sm pt-space-xs">
+<!-- Search Field (5 Cols) -->
+<div class="md:col-span-5 relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full pl-10 pr-space-md py-2 bg-surface-container-low text-on-surface placeholder:text-on-surface-variant rounded-lg font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary transition-all" placeholder="Search by vehicle (e.g. MH 12), driver name, company, or doc..." type="text"/>
+</div>
+<!-- Section / Category Dropdown (2 Cols) -->
+<div class="md:col-span-2 relative">
+<select class="w-full appearance-none pl-3 pr-8 py-2 bg-surface-container-low text-on-surface rounded-lg font-label-md text-label-md focus:outline-none focus:ring-2 focus:ring-secondary transition-all cursor-pointer">
+<option>All Sections</option>
+<option>Vehicles (Commercial)</option>
+<option>Drivers (HMV/LMV)</option>
+<option>Companies &amp; Branches</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[20px]">expand_more</span>
+</div>
+<!-- Status Dropdown (2 Cols) -->
+<div class="md:col-span-2 relative">
+<select class="w-full appearance-none pl-3 pr-8 py-2 bg-surface-container-low text-on-surface rounded-lg font-label-md text-label-md focus:outline-none focus:ring-2 focus:ring-secondary transition-all cursor-pointer">
+<option>All Statuses</option>
+<option>Pending Dispatch</option>
+<option>Sent</option>
+<option>Failed / Bounced</option>
+<option>Cancelled</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[20px]">filter_list</span>
+</div>
+<!-- Channel Filter (2 Cols) -->
+<div class="md:col-span-2 relative">
+<select class="w-full appearance-none pl-3 pr-8 py-2 bg-surface-container-low text-on-surface rounded-lg font-label-md text-label-md focus:outline-none focus:ring-2 focus:ring-secondary transition-all cursor-pointer">
+<option>All Channels</option>
+<option>In-app Alert</option>
+<option>Email</option>
+<option>WhatsApp &amp; SMS</option>
+</select>
+<span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none text-[20px]">notifications</span>
+</div>
+<!-- Date Range Selector (1 Col) -->
+<div class="md:col-span-1">
+<button class="w-full py-2 bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface rounded-lg flex items-center justify-center transition-colors" title="Select Date Range: Next 30 Days" type="button">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Compliance Alert Data Table -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-space-sm pl-space-md pr-space-sm" scope="col">Schedule / Dispatched</th>
+<th class="py-space-sm px-space-sm" scope="col">Entity &amp; Record</th>
+<th class="py-space-sm px-space-sm" scope="col">Document Target</th>
+<th class="py-space-sm px-space-sm" scope="col">Alert Frequency</th>
+<th class="py-space-sm px-space-sm" scope="col">Channel</th>
+<th class="py-space-sm px-space-sm" scope="col">Status</th>
+<th class="py-space-sm px-space-sm" scope="col">Recipient</th>
+<th class="py-space-sm pr-space-md pl-space-sm text-right" scope="col">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/60 font-body-md text-body-md text-on-surface">
+<!-- Row 1: Vehicle Insurance - 7 Days Before -->
+<tr class="hover:bg-surface-container-low/80 transition-colors group">
+<td class="py-space-md pl-space-md pr-space-sm align-top whitespace-nowrap">
+<div class="font-label-md text-label-md font-semibold text-on-surface">02 Dec 2026</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">nest_clock_farsight_analog</span> 09:00 AM IST
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="flex items-start gap-space-xs">
+<span class="mt-0.5 p-1 rounded bg-primary-fixed text-on-primary-fixed-variant material-symbols-outlined text-[16px]">local_shipping</span>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-primary">MH 12 AB 1234</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Tata Signa 4825.TK • 16-Wheeler</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface">Vehicle Insurance Policy</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Bajaj Allianz • #BA-7749201</div>
+<div class="font-label-sm text-label-sm text-tertiary mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">event_busy</span> Expires: 09 Dec 2026
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+                  7 days before
+                </span>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-surface-container-high text-primary" title="Email Dispatch">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+</span>
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-surface-container-high text-primary" title="In-App Push Notification">
+<span class="material-symbols-outlined text-[16px]">notifications</span>
+</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary">schedule</span>
+                  Pending
+                </span>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface">Rajesh Sharma</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Fleet Owner / Director</div>
+</td>
+<td class="py-space-md pr-space-md pl-space-sm align-top text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="View Compliance Document" type="button">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-secondary hover:bg-surface-container rounded-lg transition-colors" title="Trigger Instant Send Now" type="button">
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" title="Alert Options" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: National Permit - Due Today -->
+<tr class="hover:bg-surface-container-low/80 transition-colors group bg-surface-container-lowest">
+<td class="py-space-md pl-space-md pr-space-sm align-top whitespace-nowrap">
+<div class="font-label-md text-label-md font-semibold text-tertiary-container">Today, 10:00 AM</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">done_all</span> Dispatched
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="flex items-start gap-space-xs">
+<span class="mt-0.5 p-1 rounded bg-primary-fixed text-on-primary-fixed-variant material-symbols-outlined text-[16px]">local_shipping</span>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-primary">MH 14 DE 5678</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Ashok Leyland 3518 • Multi-Axle</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface">National Permit (Form 48)</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">All India Tourist &amp; Goods #NP-094112</div>
+<div class="font-label-sm text-label-sm text-error font-medium mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">alarm</span> Expires at 11:59 PM Tonight
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">priority_high</span>
+                  Due today
+                </span>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-surface-container-high text-primary" title="In-App Realtime Toast">
+<span class="material-symbols-outlined text-[16px]">notifications_active</span>
+</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                  Sent
+                </span>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface">Transport Dispatch Desk</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Chakan Hub Operations</div>
+</td>
+<td class="py-space-md pr-space-md pl-space-sm align-top text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="View Document" type="button">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="View Delivery Receipt" type="button">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" title="More" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Heavy Driver Licence - 30 Days Before -->
+<tr class="hover:bg-surface-container-low/80 transition-colors group">
+<td class="py-space-md pl-space-md pr-space-sm align-top whitespace-nowrap">
+<div class="font-label-md text-label-md font-semibold text-on-surface">05 Dec 2026</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">nest_clock_farsight_analog</span> 08:30 AM IST
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="flex items-start gap-space-xs">
+<span class="mt-0.5 p-1 rounded bg-secondary-container text-on-secondary-container material-symbols-outlined text-[16px]">badge</span>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-primary">Ramesh Patil</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Driver ID: DL-1420110012345</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface">Heavy Transport Licence (HMV)</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">MH-14 Pimpri Chinchwad RTO</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">calendar_today</span> Renewal due: 04 Jan 2027
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">info</span>
+                  30 days before
+                </span>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-surface-container-high text-primary" title="Email Dispatch">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">schedule</span>
+                  Pending
+                </span>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface">Ramesh Patil &amp; Rajesh Sharma</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Driver &amp; Fleet Supervisor</div>
+</td>
+<td class="py-space-md pr-space-md pl-space-sm align-top text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="View Driving Licence" type="button">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-secondary hover:bg-surface-container rounded-lg transition-colors" title="Instant Send" type="button">
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" title="More" type="button">
+<span class="material-symbols-outlined text-[20px]">more_vert</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4: Fitness Certificate - Overdue (Failed Delivery) -->
+<tr class="hover:bg-surface-container-low/80 transition-colors group bg-error-container/10">
+<td class="py-space-md pl-space-md pr-space-sm align-top whitespace-nowrap">
+<div class="font-label-md text-label-md font-semibold text-error">28 Nov 2026</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">error</span> 11:15 AM IST
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="flex items-start gap-space-xs">
+<span class="mt-0.5 p-1 rounded bg-primary-fixed text-on-primary-fixed-variant material-symbols-outlined text-[16px]">local_shipping</span>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-primary">MH 12 AB 1234</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Tata Signa 4825.TK</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-error">Fitness Certificate (FC)</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">RTO Inspection #FC-2025-9981</div>
+<div class="font-label-sm text-label-sm text-error font-semibold mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">warning</span> Overdue by 3 days!
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-error text-on-error font-label-sm text-label-sm font-semibold shadow-xs">
+<span class="material-symbols-outlined text-[14px]">error</span>
+                  Overdue
+                </span>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-error-container text-on-error-container" title="Email Delivery Failed">
+<span class="material-symbols-outlined text-[16px]">mail_lock</span>
+</span>
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-surface-container-high text-primary" title="In-App Push">
+<span class="material-symbols-outlined text-[16px]">notifications</span>
+</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<div>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+                    Failed
+                  </span>
+<div class="text-[11px] text-error mt-0.5">Mailbox Full (552)</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface">rajesh@sailogistics.in</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Primary Compliance Admin</div>
+</td>
+<td class="py-space-md pr-space-md pl-space-sm align-top text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="inline-flex items-center gap-1 px-2.5 py-1 bg-primary text-on-primary font-label-sm text-label-sm rounded shadow-xs hover:bg-primary-container transition-colors" title="Retry Email Delivery" type="button">
+<span class="material-symbols-outlined text-[15px]">refresh</span>
+                    Retry
+                  </button>
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="View Error Diagnostic Log" type="button">
+<span class="material-symbols-outlined text-[20px]">assignment_late</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5: Trade Licence PCMC - Cancelled Early Renewal -->
+<tr class="hover:bg-surface-container-low/80 transition-colors group opacity-85">
+<td class="py-space-md pl-space-md pr-space-sm align-top whitespace-nowrap">
+<div class="font-label-md text-label-md font-semibold text-on-surface">01 Dec 2026</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[14px]">auto_delete</span> 10:00 AM IST
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="flex items-start gap-space-xs">
+<span class="mt-0.5 p-1 rounded bg-surface-container-high text-primary material-symbols-outlined text-[16px]">business</span>
+<div>
+<div class="font-label-lg text-label-lg font-semibold text-primary">Sai Logistics Pvt Ltd</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Entity Code: #CMP-104 • Pune North</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface line-through text-on-surface-variant">Trade Licence PCMC</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Municipal Corp #TL-PC-89823</div>
+<div class="font-label-sm text-label-sm text-secondary font-medium mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">check</span> Valid till Dec 2027
+                </div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">info</span>
+                  30 days before
+                </span>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<div class="flex items-center gap-1.5 opacity-60">
+<span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-surface-container text-on-surface-variant" title="In-App Notification">
+<span class="material-symbols-outlined text-[16px]">notifications_off</span>
+</span>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top whitespace-nowrap">
+<div>
+<span class="inline-flex items-center gap-1 px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">block</span>
+                    Cancelled
+                  </span>
+<div class="text-[11px] text-on-surface-variant mt-0.5">Renewed Early</div>
+</div>
+</td>
+<td class="py-space-md px-space-sm align-top">
+<div class="font-label-md text-label-md font-medium text-on-surface">Compliance Desk</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Central Accounts Team</div>
+</td>
+<td class="py-space-md pr-space-md pl-space-sm align-top text-right whitespace-nowrap">
+<div class="flex items-center justify-end gap-1">
+<button class="p-1.5 text-on-surface-variant hover:text-primary hover:bg-surface-container rounded-lg transition-colors" title="View Replaced Document" type="button">
+<span class="material-symbols-outlined text-[20px]">description</span>
+</button>
+<button class="p-1.5 text-on-surface-variant hover:text-on-surface hover:bg-surface-container rounded-lg transition-colors" title="Audit Trail" type="button">
+<span class="material-symbols-outlined text-[20px]">history_edu</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination & Table Footer -->
+<footer class="p-space-md bg-surface-container-lowest flex items-center justify-between flex-wrap gap-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant font-label-md text-label-md">
+<span>Showing <strong class="text-on-surface">1 - 5</strong> of <strong class="text-on-surface">24</strong> alerts</span>
+<span class="text-outline-variant">•</span>
+<div class="flex items-center gap-1">
+<span>Rows per page:</span>
+<select class="bg-surface-container-low text-on-surface rounded px-2 py-0.5 font-label-sm text-label-sm border-0 focus:ring-1 focus:ring-secondary cursor-pointer">
+<option>10</option>
+<option>25</option>
+<option>50</option>
+</select>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container text-outline font-label-md text-label-md cursor-not-allowed" disabled="" type="button">
+            Previous
+          </button>
+<button class="w-8 h-8 rounded font-label-md text-label-md font-semibold bg-primary text-on-primary flex items-center justify-center shadow-xs" type="button">
+            1
+          </button>
+<button class="w-8 h-8 rounded font-label-md text-label-md text-on-surface hover:bg-surface-container-high flex items-center justify-center transition-colors" type="button">
+            2
+          </button>
+<button class="w-8 h-8 rounded font-label-md text-label-md text-on-surface hover:bg-surface-container-high flex items-center justify-center transition-colors" type="button">
+            3
+          </button>
+<span class="px-1 text-on-surface-variant">...</span>
+<button class="px-space-sm py-1 rounded bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" type="button">
+            Next
+          </button>
+</div>
+</footer>
+</div>
+<!-- Indian Compliance Explanatory Footnote Note Box -->
+<div class="mt-space-lg p-space-md rounded-xl bg-surface-container-low flex items-start gap-space-md">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">policy</span>
+</div>
+<div class="flex-1">
+<h4 class="font-label-lg text-label-lg font-semibold text-primary">Compliance Schedule Policy &amp; SLA</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5 leading-relaxed">
+          Alert dispatches run automatically through our background compliance engine at configured intervals (30-day early advisory, 7-day operational countdown, and day-of-expiry deadline notice). Notifications are dispatched in accordance with state RTO mandates to prevent commercial vehicle challans, checkpoint detainments, and operational invalidation under Rule 62 of the Central Motor Vehicles Rules.
+        </p>
+</div>
+</div>
+</div>
+<!-- Interactive State Handler Script -->
+<script>
+    (function() {
+      // 1. Sync / Manual Run Micro-interaction
+      const runBtn = document.getElementById('manualRunBtn');
+      const syncIcon = document.getElementById('syncIcon');
+      
+      if (runBtn && syncIcon) {
+        runBtn.addEventListener('click', function() {
+          syncIcon.classList.add('animate-spin');
+          runBtn.disabled = true;
+          const origText = runBtn.querySelector('span:last-child').textContent;
+          runBtn.querySelector('span:last-child').textContent = 'Syncing...';
+          
+          setTimeout(() => {
+            syncIcon.classList.remove('animate-spin');
+            runBtn.disabled = false;
+            runBtn.querySelector('span:last-child').textContent = 'Synced Just Now';
+            setTimeout(() => {
+              runBtn.querySelector('span:last-child').textContent = origText;
+            }, 3000);
+          }, 1400);
+        });
+      }
+
+      // 2. Tab switching visual active states
+      const tabUpcoming = document.getElementById('tabUpcoming');
+      const tabHistory = document.getElementById('tabHistory');
+
+      if (tabUpcoming && tabHistory) {
+        tabUpcoming.addEventListener('click', function() {
+          tabUpcoming.className = 'inline-flex items-center gap-space-xs px-space-md py-space-xs rounded font-label-md text-label-md font-semibold bg-surface-container-lowest text-primary shadow-sm transition-all';
+          tabHistory.className = 'inline-flex items-center gap-space-xs px-space-md py-space-xs rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all';
+        });
+
+        tabHistory.addEventListener('click', function() {
+          tabHistory.className = 'inline-flex items-center gap-space-xs px-space-md py-space-xs rounded font-label-md text-label-md font-semibold bg-surface-container-lowest text-primary shadow-sm transition-all';
+          tabUpcoming.className = 'inline-flex items-center gap-space-xs px-space-md py-space-xs rounded font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-all';
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>

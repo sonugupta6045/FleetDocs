@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - FleetDocs</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              DEFAULT: '#1F4E79',
+              dark: '#163a5c',
+              light: '#2a659c'
+            },
+            accent: {
+              DEFAULT: '#0F766E',
+            },
+            status: {
+              expired: '#B91C1C',
+              expiredBg: '#FEF2F2',
+              expiredBorder: '#FCA5A5'
+            },
+            canvasBg: '#F7F8FA',
+          },
+          borderRadius: {
+            'custom': '8px',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #F7F8FA;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-canvasBg flex flex-col justify-between text-slate-800 antialiased selection:bg-brand selection:text-white">
+  
+  <!-- Subtle Header / Top Bar Area -->
+  <header class="w-full px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-2.5">
+      <div class="w-9 h-9 rounded-custom bg-brand/10 text-brand flex items-center justify-center font-bold text-lg border border-brand/20">
+        <svg class="w-5 h-5 text-brand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <path d="M9 15h6"></path>
+          <path d="M9 18h4"></path>
+          <path d="M9 12h1"></path>
+        </svg>
+      </div>
+      <span class="text-xl font-bold tracking-tight text-slate-900">FleetDocs</span>
+    </div>
+    
+    <div class="text-xs text-slate-500 flex items-center gap-1.5">
+      <span class="inline-block w-2 h-2 rounded-full bg-emerald-500"></span>
+      Compliance System Online
+    </div>
+  </header>
+
+  <!-- Main Login Container (Desktop Centered) -->
+  <main class="flex-1 flex items-center justify-center px-4 py-8">
+    <div class="w-full max-w-[440px] bg-white border border-slate-200/90 rounded-custom shadow-sm p-8 sm:p-10 transition-all">
+      
+      <!-- Brand & Title Header -->
+      <div class="text-center mb-7">
+        <div class="inline-flex items-center justify-center w-14 h-14 rounded-custom bg-[#1F4E79]/10 text-brand border border-[#1F4E79]/20 mb-3 shadow-xs">
+          <!-- Truck & Document compliance emblem -->
+          <svg class="w-7 h-7 text-[#1F4E79]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="1" y="3" width="15" height="13" rx="2"></rect>
+            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+          </svg>
+        </div>
+        <h1 class="text-2xl font-bold tracking-tight text-slate-900">FleetDocs</h1>
+        <p class="text-sm text-slate-500 mt-1">Fleet Compliance & Document Manager</p>
+      </div>
+
+      <!-- Inline Error Banner (as specified in prompt) -->
+      <div class="mb-6 p-3.5 bg-status-expiredBg border border-status-expiredBorder rounded-custom flex items-start gap-2.5 text-status-expired text-sm animate-fade-in" role="alert">
+        <svg class="w-5 h-5 flex-shrink-0 mt-0.5 text-status-expired" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+        <div class="flex-1 font-medium leading-tight">
+          Email or password is incorrect
+          <div class="text-xs font-normal text-red-700/80 mt-0.5">Please check your login credentials and try again.</div>
+        </div>
+      </div>
+
+      <!-- Login Form -->
+      <form action="#" method="POST" class="space-y-4" onsubmit="event.preventDefault();">
+        
+        <!-- Email Field -->
+        <div>
+          <label for="email" class="block text-sm font-semibold text-slate-700 mb-1.5">
+            Email or Mobile Number
+          </label>
+          <div class="relative">
+            <input 
+              type="text" 
+              id="email" 
+              name="email" 
+              value="rajesh@sailogistics.in"
+              placeholder="e.g. name@transport.com or 98200..." 
+              class="w-full px-3.5 py-2.5 text-base text-slate-800 bg-white border border-red-400 rounded-custom focus:outline-none focus:ring-2 focus:ring-red-200 focus:border-status-expired transition-all placeholder:text-slate-400"
+              aria-invalid="true"
+              aria-describedby="email-error"
+            />
+            <div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none text-red-500">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+          </div>
+          <p class="text-xs text-status-expired mt-1" id="email-error">Invalid combination for this transport account</p>
+        </div>
+
+        <!-- Password Field with Show/Hide Toggle -->
+        <div>
+          <div class="flex items-center justify-between mb-1.5">
+            <label for="password" class="block text-sm font-semibold text-slate-700">
+              Password
+            </label>
+          </div>
+          <div class="relative">
+            <input 
+              type="password" 
+              id="password" 
+              name="password" 
+              value="••••••••••••"
+              placeholder="Enter your password" 
+              class="w-full pl-3.5 pr-11 py-2.5 text-base text-slate-800 bg-white border border-red-400 rounded-custom focus:outline-none focus:ring-2 focus:ring-red-200 focus:border-status-expired transition-all placeholder:text-slate-400"
+              aria-invalid="true"
+            />
+            <!-- Show/Hide Toggle Button -->
+            <button 
+              type="button" 
+              id="togglePassword" 
+              onclick="const p = document.getElementById('password'); const isP = p.type === 'password'; p.type = isP ? 'text' : 'password'; this.setAttribute('aria-label', isP ? 'Hide password' : 'Show password'); document.getElementById('eyeOpen').classList.toggle('hidden'); document.getElementById('eyeClosed').classList.toggle('hidden');" 
+              class="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 hover:text-slate-800 focus:outline-none"
+              aria-label="Show password"
+            >
+              <!-- Eye Closed (Password Hidden) -->
+              <svg id="eyeClosed" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                <line x1="1" y1="1" x2="23" y2="23"></line>
+              </svg>
+              <!-- Eye Open (Password Visible) -->
+              <svg id="eyeOpen" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Remember Me & Forgot Password Row -->
+        <div class="flex items-center justify-between pt-1 pb-1">
+          <label class="flex items-center gap-2 cursor-pointer select-none">
+            <input 
+              type="checkbox" 
+              name="remember" 
+              id="remember" 
+              checked
+              class="w-4 h-4 rounded border-slate-300 text-brand focus:ring-brand focus:ring-offset-0 focus:ring-1 cursor-pointer accent-[#1F4E79]"
+            />
+            <span class="text-sm font-medium text-slate-700">Remember me</span>
+          </label>
+          <a href="#" class="text-sm font-semibold text-brand hover:text-brand-dark hover:underline focus:outline-none focus:ring-2 focus:ring-brand/20 rounded">
+            Forgot password?
+          </a>
+        </div>
+
+        <!-- Primary Log In Button -->
+        <div class="pt-2">
+          <button 
+            type="submit" 
+            class="w-full py-3 px-4 bg-brand hover:bg-brand-dark active:bg-slate-900 text-white font-semibold text-base rounded-custom shadow-xs hover:shadow transition-colors flex items-center justify-center gap-2 focus:outline-none focus:ring-2 focus:ring-brand/40 focus:ring-offset-2"
+          >
+            <span>Log in</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+
+      </form>
+
+      <!-- Trust & Help Footer within card -->
+      <div class="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+        <span class="flex items-center gap-1">
+          <svg class="w-3.5 h-3.5 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          Bank-grade 256-bit encryption
+        </span>
+        <a href="#" class="text-slate-600 hover:text-brand font-medium">Need help?</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="w-full py-4 text-center text-xs text-slate-400">
+    <p>© 2026 FleetDocs India. Dedicated fleet compliance management for transport operators.</p>
+  </footer>
+
+</body>
+</html>

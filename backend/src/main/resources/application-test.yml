@@ -1,0 +1,9 @@
+spring:
+  jpa:
+    show-sql: false
+  flyway:
+    clean-disabled: true
+
+app:
+  jwt:
+    secret: test-only-jwt-secret-key-with-at-least-32-bytes-length-123456

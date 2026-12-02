@@ -1,0 +1,17 @@
+package com.fleetdocs.config;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+import java.time.Clock;
+import java.time.ZoneId;
+import org.junit.jupiter.api.Test;
+
+class ClockConfigTest {
+
+    @Test
+    void clockUsesConfiguredAsiaKolkataZone() {
+        ClockConfig config = new ClockConfig();
+        Clock clock = config.clock("Asia/Kolkata");
+        assertThat(clock.getZone()).isEqualTo(ZoneId.of("Asia/Kolkata"));
+    }
+}

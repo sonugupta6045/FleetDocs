@@ -1,6 +1,7 @@
 package com.fleetdocs.company;
 
 import com.fleetdocs.common.validation.IndianContactValidator;
+import com.fleetdocs.document.OwnerDocumentSummary;
 import java.time.Instant;
 import java.util.UUID;
 
@@ -16,9 +17,14 @@ public record CompanyDto(
         boolean isActive,
         Instant deletedAt,
         Instant createdAt,
-        Instant updatedAt) {
+        Instant updatedAt,
+        OwnerDocumentSummary documentSummary) {
 
     public static CompanyDto from(Company c) {
+        return from(c, null);
+    }
+
+    public static CompanyDto from(Company c, OwnerDocumentSummary documentSummary) {
         return new CompanyDto(
                 c.getId(),
                 c.getName(),
@@ -31,6 +37,7 @@ public record CompanyDto(
                 c.isActive(),
                 c.getDeletedAt(),
                 c.getCreatedAt(),
-                c.getUpdatedAt());
+                c.getUpdatedAt(),
+                documentSummary);
     }
 }

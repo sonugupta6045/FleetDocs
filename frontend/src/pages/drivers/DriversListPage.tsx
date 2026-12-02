@@ -2,9 +2,13 @@ import { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { Edit2, Eye, IdCard, Phone, Plus, RotateCcw, Search, Trash2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import {
+  getPageComplianceSummary,
+  RecordDocumentSummaryBadge,
+} from '@/components/documents/RecordDocumentSummaryBadge';
 import { ConfirmDeleteDialog } from '@/components/master/ConfirmDeleteDialog';
 import { PaginationBar } from '@/components/master/PaginationBar';
-import { CompliancePlaceholderBadge, StatusBadge } from '@/components/master/StatusBadge';
+import { StatusBadge } from '@/components/master/StatusBadge';
 import { EmptyState } from '@/components/system/EmptyState';
 import { TableSkeleton } from '@/components/system/Skeletons';
 import { useAuth } from '@/lib/auth';
@@ -118,8 +122,10 @@ export function DriversListPage() {
           <p className="text-2xl font-bold text-[#15803D] mt-1">{activeCount}</p>
         </div>
         <div className="bg-white rounded-[8px] border border-slate-200 p-4">
-          <p className="text-sm font-medium text-slate-600">Document Tracking</p>
-          <p className="text-base font-semibold text-slate-800 mt-2">Ready for Phase 3</p>
+          <p className="text-sm font-medium text-slate-600">Document Compliance</p>
+          <p className="text-base font-semibold text-slate-800 mt-2">
+            {getPageComplianceSummary(items)}
+          </p>
         </div>
         <div className="bg-white rounded-[8px] border border-slate-200 p-4">
           <p className="text-sm font-medium text-slate-600">Filter</p>
@@ -229,7 +235,7 @@ export function DriversListPage() {
                         <StatusBadge isActive={d.isActive} deletedAt={d.deletedAt} />
                       </td>
                       <td className="py-3.5 px-4">
-                        <CompliancePlaceholderBadge />
+                        <RecordDocumentSummaryBadge summary={d.documentSummary} />
                       </td>
                       <td className="py-3.5 px-4">
                         <div className="flex items-center justify-end gap-1">
@@ -307,7 +313,7 @@ export function DriversListPage() {
                   )}
 
                   <div className="flex items-center justify-between pt-1">
-                    <CompliancePlaceholderBadge />
+                    <RecordDocumentSummaryBadge summary={d.documentSummary} />
                     <div className="flex items-center gap-1">
                       {!d.deletedAt ? (
                         <>

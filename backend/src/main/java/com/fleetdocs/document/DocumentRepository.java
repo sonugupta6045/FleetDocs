@@ -1,5 +1,6 @@
 package com.fleetdocs.document;
 
+import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -27,4 +28,15 @@ public interface DocumentRepository extends JpaRepository<Document, UUID> {
             ORDER BY d.createdAt DESC
             """)
     List<Document> findByOwner(@Param("section") String section, @Param("ownerId") UUID ownerId);
+
+    @Query(
+            """
+            SELECT d FROM Document d
+            JOIN FETCH d.documentType
+            WHERE d.deletedAt IS NULL
+              AND ((:section = 'VEHICLE' AND d.vehicleId IN :ownerIds)
+                OR (:section = 'DRIVER' AND d.driverId IN :ownerIds)
+                OR (:section = 'COMPANY' AND d.companyId IN :ownerIds))
+            """)
+    List<Document> findByOwners(@Param("section") String section, @Param("ownerIds") Collection<UUID> ownerIds);
 }

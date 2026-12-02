@@ -1,5 +1,6 @@
 package com.fleetdocs.vehicle;
 
+import com.fleetdocs.document.OwnerDocumentSummary;
 import java.math.BigDecimal;
 import java.time.Instant;
 import java.util.UUID;
@@ -15,9 +16,14 @@ public record VehicleDto(
         boolean isActive,
         Instant deletedAt,
         Instant createdAt,
-        Instant updatedAt) {
+        Instant updatedAt,
+        OwnerDocumentSummary documentSummary) {
 
     public static VehicleDto from(Vehicle v) {
+        return from(v, null);
+    }
+
+    public static VehicleDto from(Vehicle v, OwnerDocumentSummary documentSummary) {
         return new VehicleDto(
                 v.getId(),
                 v.getVehicleNumber(),
@@ -29,6 +35,7 @@ public record VehicleDto(
                 v.isActive(),
                 v.getDeletedAt(),
                 v.getCreatedAt(),
-                v.getUpdatedAt());
+                v.getUpdatedAt(),
+                documentSummary);
     }
 }

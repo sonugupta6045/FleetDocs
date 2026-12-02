@@ -1,4 +1,5 @@
 import { apiRequest } from './api';
+import type { OwnerDocumentSummary } from './documents';
 import type { PageResponse } from './pagination';
 
 export type CapacityUnit = 'TONS' | 'KG';
@@ -15,6 +16,7 @@ export interface VehicleDto {
   deletedAt: string | null;
   createdAt: string;
   updatedAt: string;
+  documentSummary?: OwnerDocumentSummary | null;
 }
 
 export interface VehiclePayload {

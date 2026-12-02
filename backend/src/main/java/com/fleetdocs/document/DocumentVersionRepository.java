@@ -1,5 +1,6 @@
 package com.fleetdocs.document;
 
+import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -10,6 +11,8 @@ import org.springframework.data.repository.query.Param;
 public interface DocumentVersionRepository extends JpaRepository<DocumentVersion, UUID> {
 
     Optional<DocumentVersion> findByDocumentIdAndIsCurrentTrue(UUID documentId);
+
+    List<DocumentVersion> findByDocumentIdInAndIsCurrentTrue(Collection<UUID> documentIds);
 
     List<DocumentVersion> findByIsCurrentTrue();
 

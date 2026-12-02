@@ -1,4 +1,5 @@
 import { apiRequest } from './api';
+import type { OwnerDocumentSummary } from './documents';
 import type { PageResponse } from './pagination';
 
 export interface CompanyDto {
@@ -14,6 +15,7 @@ export interface CompanyDto {
   deletedAt: string | null;
   createdAt: string;
   updatedAt: string;
+  documentSummary?: OwnerDocumentSummary | null;
 }
 
 export interface CompanyPayload {

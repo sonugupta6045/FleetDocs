@@ -1,4 +1,5 @@
 import { apiRequest } from './api';
+import type { OwnerDocumentSummary } from './documents';
 import type { PageResponse } from './pagination';
 
 export interface DriverDto {
@@ -12,6 +13,7 @@ export interface DriverDto {
   deletedAt: string | null;
   createdAt: string;
   updatedAt: string;
+  documentSummary?: OwnerDocumentSummary | null;
 }
 
 export interface DriverPayload {

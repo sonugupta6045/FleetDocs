@@ -3,6 +3,17 @@ import { apiRequest } from './api';
 export type OwnerCategory = 'VEHICLE' | 'DRIVER' | 'COMPANY';
 export type DocumentStatus = 'MISSING' | 'MISSING_DATE' | 'VALID' | 'EXPIRING' | 'EXPIRED';
 
+export interface OwnerDocumentSummary {
+  uploadedMandatoryCount: number;
+  totalMandatoryCount: number;
+  uploadedTotalCount: number;
+  totalActiveTypesCount: number;
+  expiredCount: number;
+  expiringCount: number;
+  missingMandatoryCount: number;
+  overallStatus: DocumentStatus;
+}
+
 export interface DocumentTypeDto {
   id: string;
   name: string;

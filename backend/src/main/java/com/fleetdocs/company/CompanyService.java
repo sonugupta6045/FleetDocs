@@ -5,8 +5,13 @@ import com.fleetdocs.auth.PermissionService;
 import com.fleetdocs.common.api.BusinessException;
 import com.fleetdocs.common.api.PageResponse;
 import com.fleetdocs.common.validation.IndianContactValidator;
+import com.fleetdocs.document.OwnerCategory;
+import com.fleetdocs.document.OwnerDocumentSummary;
+import com.fleetdocs.document.OwnerDocumentSummaryService;
 import java.time.Clock;
+import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 import org.springframework.data.domain.Page;
@@ -28,16 +33,19 @@ public class CompanyService {
     private final CompanyRepository companyRepository;
     private final AuditService auditService;
     private final PermissionService permissionService;
+    private final OwnerDocumentSummaryService documentSummaryService;
     private final Clock clock;
 
     public CompanyService(
             CompanyRepository companyRepository,
             AuditService auditService,
             PermissionService permissionService,
+            OwnerDocumentSummaryService documentSummaryService,
             Clock clock) {
         this.companyRepository = companyRepository;
         this.auditService = auditService;
         this.permissionService = permissionService;
+        this.documentSummaryService = documentSummaryService;
         this.clock = clock;
     }
 
@@ -65,8 +73,11 @@ public class CompanyService {
         Pageable pageable =
                 PageRequest.of(Math.max(page, 0), Math.min(Math.max(size, 1), 100), Sort.by(direction, sortField));
 
-        Page<CompanyDto> result =
-                companyRepository.search(safeSearch, normalizedStatus, pageable).map(CompanyDto::from);
+        Page<Company> entityPage = companyRepository.search(safeSearch, normalizedStatus, pageable);
+        List<UUID> ids = entityPage.getContent().stream().map(Company::getId).toList();
+        Map<UUID, OwnerDocumentSummary> summaries =
+                documentSummaryService.summarizeForOwners(OwnerCategory.COMPANY, ids);
+        Page<CompanyDto> result = entityPage.map(c -> CompanyDto.from(c, summaries.get(c.getId())));
         return PageResponse.from(result);
     }
 
@@ -82,7 +93,9 @@ public class CompanyService {
                                 () ->
                                         new BusinessException(
                                                 HttpStatus.NOT_FOUND, "COMPANY_NOT_FOUND", "Company not found"));
-        return CompanyDto.from(company);
+        OwnerDocumentSummary summary =
+                documentSummaryService.summarizeForOwner(OwnerCategory.COMPANY, company.getId());
+        return CompanyDto.from(company, summary);
     }
 
     @Transactional

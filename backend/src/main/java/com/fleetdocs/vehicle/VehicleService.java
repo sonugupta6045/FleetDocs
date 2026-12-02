@@ -5,11 +5,15 @@ import com.fleetdocs.auth.PermissionService;
 import com.fleetdocs.common.api.BusinessException;
 import com.fleetdocs.common.api.FieldErrorItem;
 import com.fleetdocs.common.api.PageResponse;
+import com.fleetdocs.document.OwnerCategory;
+import com.fleetdocs.document.OwnerDocumentSummary;
+import com.fleetdocs.document.OwnerDocumentSummaryService;
 import java.math.BigDecimal;
 import java.time.Clock;
 import java.time.Instant;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 import org.springframework.data.domain.Page;
@@ -31,16 +35,19 @@ public class VehicleService {
     private final VehicleRepository vehicleRepository;
     private final AuditService auditService;
     private final PermissionService permissionService;
+    private final OwnerDocumentSummaryService documentSummaryService;
     private final Clock clock;
 
     public VehicleService(
             VehicleRepository vehicleRepository,
             AuditService auditService,
             PermissionService permissionService,
+            OwnerDocumentSummaryService documentSummaryService,
             Clock clock) {
         this.vehicleRepository = vehicleRepository;
         this.auditService = auditService;
         this.permissionService = permissionService;
+        this.documentSummaryService = documentSummaryService;
         this.clock = clock;
     }
 
@@ -69,8 +76,12 @@ public class VehicleService {
                 "asc".equalsIgnoreCase(sortDir) ? Sort.Direction.ASC : Sort.Direction.DESC;
         Pageable pageable = PageRequest.of(Math.max(page, 0), Math.min(Math.max(size, 1), 100), Sort.by(direction, sortField));
 
-        Page<VehicleDto> result =
-                vehicleRepository.search(safeSearch, normalizedStatus, safeType, pageable).map(VehicleDto::from);
+        Page<Vehicle> entityPage =
+                vehicleRepository.search(safeSearch, normalizedStatus, safeType, pageable);
+        List<UUID> ids = entityPage.getContent().stream().map(Vehicle::getId).toList();
+        Map<UUID, OwnerDocumentSummary> summaries =
+                documentSummaryService.summarizeForOwners(OwnerCategory.VEHICLE, ids);
+        Page<VehicleDto> result = entityPage.map(v -> VehicleDto.from(v, summaries.get(v.getId())));
         return PageResponse.from(result);
     }
 
@@ -86,7 +97,9 @@ public class VehicleService {
                                 () ->
                                         new BusinessException(
                                                 HttpStatus.NOT_FOUND, "VEHICLE_NOT_FOUND", "Vehicle not found"));
-        return VehicleDto.from(vehicle);
+        OwnerDocumentSummary summary =
+                documentSummaryService.summarizeForOwner(OwnerCategory.VEHICLE, vehicle.getId());
+        return VehicleDto.from(vehicle, summary);
     }
 
     @Transactional

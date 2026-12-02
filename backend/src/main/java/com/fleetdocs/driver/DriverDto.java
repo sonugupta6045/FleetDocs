@@ -1,6 +1,7 @@
 package com.fleetdocs.driver;
 
 import com.fleetdocs.common.validation.IndianContactValidator;
+import com.fleetdocs.document.OwnerDocumentSummary;
 import java.time.Instant;
 import java.util.UUID;
 
@@ -14,9 +15,14 @@ public record DriverDto(
         boolean isActive,
         Instant deletedAt,
         Instant createdAt,
-        Instant updatedAt) {
+        Instant updatedAt,
+        OwnerDocumentSummary documentSummary) {
 
     public static DriverDto from(Driver d) {
+        return from(d, null);
+    }
+
+    public static DriverDto from(Driver d, OwnerDocumentSummary documentSummary) {
         return new DriverDto(
                 d.getId(),
                 d.getFullName(),
@@ -27,6 +33,7 @@ public record DriverDto(
                 d.isActive(),
                 d.getDeletedAt(),
                 d.getCreatedAt(),
-                d.getUpdatedAt());
+                d.getUpdatedAt(),
+                documentSummary);
     }
 }

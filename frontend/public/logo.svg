@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Outer dark blue circle -->
+  <circle cx="64" cy="64" r="56" stroke="#1F4E79" stroke-width="7" />
+  <!-- Inner subtle ring -->
+  <circle cx="64" cy="64" r="45" stroke="#CBD5E1" stroke-width="5" />
+  <!-- Stylized F -->
+  <path
+    d="M44 92V48C44 41.3726 49.3726 36 56 36H80L72 48H57V58H72L65 68H57V84L44 92Z"
+    fill="#1F4E79"
+  />
+  <!-- Teal checkmark -->
+  <path
+    d="M62 67L74 79L102 40"
+    stroke="#14B8A6"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

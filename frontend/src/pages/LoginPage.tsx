@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { zodResolver } from '@hookform/resolvers/zod';
-import { AlertCircle, ArrowRight, Eye, EyeOff, FileText, Lock, Truck } from 'lucide-react';
+import { AlertCircle, ArrowRight, Eye, EyeOff, Lock } from 'lucide-react';
 import { useForm } from 'react-hook-form';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { z } from 'zod';
@@ -65,10 +65,8 @@ export function LoginPage() {
     <div className="min-h-screen bg-[#F7F8FA] flex flex-col justify-between text-slate-800 antialiased">
       <header className="w-full px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-2.5">
-          <div className="w-9 h-9 rounded-[8px] bg-[#1F4E79]/10 text-[#1F4E79] flex items-center justify-center border border-[#1F4E79]/20">
-            <FileText className="w-5 h-5" />
-          </div>
-          <span className="text-xl font-bold tracking-tight text-slate-900">FleetDocs</span>
+          <img src="/logo.svg" alt="FleetDocs" className="w-9 h-9 shrink-0" />
+          <span className="text-xl font-bold tracking-tight text-[#1F4E79]">FleetDocs</span>
         </div>
 
         <div className="text-xs text-slate-500 flex items-center gap-1.5">
@@ -80,10 +78,8 @@ export function LoginPage() {
       <main className="flex-1 flex items-center justify-center px-4 py-8">
         <div className="w-full max-w-[440px] bg-white border border-slate-200 rounded-[8px] shadow-sm p-8 sm:p-10">
           <div className="text-center mb-7">
-            <div className="inline-flex items-center justify-center w-14 h-14 rounded-[8px] bg-[#1F4E79]/10 text-[#1F4E79] border border-[#1F4E79]/20 mb-3">
-              <Truck className="w-7 h-7" />
-            </div>
-            <h1 className="text-2xl font-bold tracking-tight text-slate-900">FleetDocs</h1>
+            <img src="/logo.svg" alt="FleetDocs" className="w-16 h-16 mx-auto mb-3" />
+            <h1 className="text-2xl font-bold tracking-tight text-[#1F4E79]">FleetDocs</h1>
             <p className="text-sm text-slate-500 mt-1">Fleet Compliance &amp; Document Manager</p>
           </div>
 

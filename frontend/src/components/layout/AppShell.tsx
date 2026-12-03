@@ -101,10 +101,8 @@ export function AppShell() {
       <div>
         <div className="px-6 mb-8 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-[8px] bg-[#1F4E79] text-white flex items-center justify-center font-bold text-sm">
-              FD
-            </div>
-            <span className="text-lg font-semibold text-[#1F4E79]">FleetDocs</span>
+            <img src="/logo.svg" alt="FleetDocs" className="w-9 h-9 shrink-0" />
+            <span className="text-lg font-bold tracking-tight text-[#1F4E79]">FleetDocs</span>
           </div>
           <button
             type="button"

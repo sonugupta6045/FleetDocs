@@ -66,6 +66,7 @@ public class SecurityConfig {
                                         "/api/v1/health",
                                         "/actuator/health",
                                         "/api/v1/auth/login",
+                                        "/api/v1/auth/signup",
                                         "/api/v1/auth/logout",
                                         "/api/v1/auth/accept-invite")
                                 .permitAll()

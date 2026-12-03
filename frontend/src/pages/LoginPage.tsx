@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { AlertCircle, ArrowRight, Eye, EyeOff, Lock } from 'lucide-react';
 import { useForm } from 'react-hook-form';
-import { Navigate, useNavigate } from 'react-router-dom';
+import { Link, Navigate, useNavigate } from 'react-router-dom';
 import { z } from 'zod';
 import { ApiError } from '@/lib/api';
 import { useAuth } from '@/lib/auth';
@@ -184,7 +184,14 @@ export function LoginPage() {
             </div>
           </form>
 
-          <div className="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+          <div className="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between text-sm">
+            <span className="text-slate-600">Don&apos;t have an account?</span>
+            <Link to="/signup" className="font-semibold text-[#1F4E79] hover:underline">
+              Create account
+            </Link>
+          </div>
+
+          <div className="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
             <span className="flex items-center gap-1">
               <Lock className="w-3.5 h-3.5 text-[#0F766E]" />
               Secure session cookies

@@ -7,6 +7,7 @@ import com.fleetdocs.user.AppUser;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpHeaders;
+import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -26,6 +27,14 @@ public class AuthController {
     public AuthController(AuthService authService, SettingsService settingsService) {
         this.authService = authService;
         this.settingsService = settingsService;
+    }
+
+    @PostMapping("/signup")
+    public ResponseEntity<UserDto> signup(@Valid @RequestBody SignupRequest request) {
+        AuthService.LoginResult result = authService.signup(request);
+        return ResponseEntity.status(HttpStatus.CREATED)
+                .header(HttpHeaders.SET_COOKIE, result.cookie().toString())
+                .body(result.user());
     }
 
     @PostMapping("/login")

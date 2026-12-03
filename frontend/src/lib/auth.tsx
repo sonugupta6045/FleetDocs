@@ -21,11 +21,19 @@ export interface LoginPayload {
   rememberMe: boolean;
 }
 
+export interface SignupPayload {
+  name: string;
+  email: string;
+  phone: string;
+  password: string;
+}
+
 interface AuthContextValue {
   user: AuthUser | null;
   isLoading: boolean;
   isInactiveAccount: boolean;
   login: (payload: LoginPayload) => Promise<AuthUser>;
+  signup: (payload: SignupPayload) => Promise<AuthUser>;
   logout: () => Promise<void>;
   updateProfile: (payload: { name: string }) => Promise<AuthUser>;
   clearInactiveFlag: () => void;
@@ -79,6 +87,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     [queryClient],
   );
 
+  const signup = useCallback(
+    async (payload: SignupPayload) => {
+      setIsInactiveAccount(false);
+      const user = await apiRequest<AuthUser>('/api/v1/auth/signup', {
+        method: 'POST',
+        body: JSON.stringify(payload),
+      });
+      queryClient.setQueryData(['auth', 'me'], user);
+      return user;
+    },
+    [queryClient],
+  );
+
   const logout = useCallback(async () => {
     await apiRequest<void>('/api/v1/auth/logout', { method: 'POST' });
     setIsInactiveAccount(false);
@@ -108,6 +129,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         isLoading: meQuery.isLoading,
         isInactiveAccount,
         login,
+        signup,
         logout,
         updateProfile,
         clearInactiveFlag,

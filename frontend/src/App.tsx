@@ -14,6 +14,7 @@ import { DriverDetailPage } from '@/pages/drivers/DriverDetailPage';
 import { DriversListPage } from '@/pages/drivers/DriversListPage';
 import { LoginPage } from '@/pages/LoginPage';
 import { ProfilePage } from '@/pages/ProfilePage';
+import { SignupPage } from '@/pages/SignupPage';
 import { AcceptInvitePage } from '@/pages/settings/AcceptInvitePage';
 import { AlertScheduleSettingsPage } from '@/pages/settings/AlertScheduleSettingsPage';
 import { AuditLogSettingsPage } from '@/pages/settings/AuditLogSettingsPage';
@@ -31,6 +32,7 @@ export function AppRoutes() {
   return (
     <Routes>
       <Route path="/login" element={<LoginPage />} />
+      <Route path="/signup" element={<SignupPage />} />
       <Route path="/accept-invite" element={<AcceptInvitePage />} />
       <Route path="/account-inactive" element={<AccountInactivePage />} />
 

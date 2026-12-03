@@ -4,6 +4,7 @@ import { AlertCircle, CheckCircle2, X } from 'lucide-react';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 import { ApiError } from '@/lib/api';
+import { useEscapeKey } from '@/lib/useEscapeKey';
 import { createCompany, updateCompany, type CompanyDto } from '@/lib/companies';
 import { cn } from '@/lib/utils';
 
@@ -90,6 +91,8 @@ export function CompanyFormDrawer({ open, company, onClose, onSaved }: CompanyFo
     }
   }, [open, company, reset]);
 
+  useEscapeKey(open && !isSubmitting, onClose);
+
   if (!open) return null;
 
   const gstValue = (watch('gstNumber') ?? '').trim().toUpperCase();
@@ -134,13 +137,16 @@ export function CompanyFormDrawer({ open, company, onClose, onSaved }: CompanyFo
 
   return (
     <div
-      className="fixed inset-0 z-50 flex justify-end bg-slate-900/40"
+      className="fixed inset-0 !mt-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-[1px]"
       role="dialog"
       aria-modal="true"
       aria-labelledby="company-drawer-title"
+      onClick={(e) => {
+        if (e.target === e.currentTarget && !isSubmitting) onClose();
+      }}
     >
-      <div className="w-full max-w-lg bg-white h-full shadow-2xl flex flex-col">
-        <div className="px-6 py-5 border-b border-slate-200 flex items-start justify-between gap-3">
+      <div className="w-full max-w-xl max-h-[90vh] bg-white rounded-[12px] border border-slate-200 shadow-2xl flex flex-col overflow-hidden">
+        <div className="px-6 py-4 border-b border-slate-200 flex items-start justify-between gap-3 shrink-0">
           <div>
             <h2 id="company-drawer-title" className="text-xl font-semibold text-slate-900">
               {isEdit ? 'Edit Company' : 'Add Company'}

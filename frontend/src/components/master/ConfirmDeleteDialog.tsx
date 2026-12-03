@@ -1,4 +1,5 @@
 import { AlertTriangle, X } from 'lucide-react';
+import { useEscapeKey } from '@/lib/useEscapeKey';
 
 interface ConfirmDeleteDialogProps {
   open: boolean;
@@ -17,14 +18,19 @@ export function ConfirmDeleteDialog({
   onCancel,
   onConfirm,
 }: ConfirmDeleteDialogProps) {
+  useEscapeKey(open && !isSubmitting, onCancel);
+
   if (!open) return null;
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50"
+      className="fixed inset-0 !mt-0 z-50 flex items-center justify-center p-4 bg-slate-900/50"
       role="dialog"
       aria-modal="true"
       aria-labelledby="confirm-delete-title"
+      onClick={(e) => {
+        if (e.target === e.currentTarget && !isSubmitting) onCancel();
+      }}
     >
       <div className="w-full max-w-md bg-white rounded-[8px] border border-slate-200 shadow-xl p-6">
         <div className="flex items-start justify-between gap-3">

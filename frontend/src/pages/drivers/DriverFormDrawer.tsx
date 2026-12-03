@@ -4,6 +4,7 @@ import { AlertCircle, X } from 'lucide-react';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 import { ApiError } from '@/lib/api';
+import { useEscapeKey } from '@/lib/useEscapeKey';
 import { createDriver, updateDriver, type DriverDto } from '@/lib/drivers';
 import { cn } from '@/lib/utils';
 
@@ -74,6 +75,8 @@ export function DriverFormDrawer({ open, driver, onClose, onSaved }: DriverFormD
     }
   }, [open, driver, reset]);
 
+  useEscapeKey(open && !isSubmitting, onClose);
+
   if (!open) return null;
 
   const isActive = watch('isActive');
@@ -114,13 +117,16 @@ export function DriverFormDrawer({ open, driver, onClose, onSaved }: DriverFormD
 
   return (
     <div
-      className="fixed inset-0 z-50 flex justify-end bg-slate-900/40"
+      className="fixed inset-0 !mt-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-[1px]"
       role="dialog"
       aria-modal="true"
       aria-labelledby="driver-drawer-title"
+      onClick={(e) => {
+        if (e.target === e.currentTarget && !isSubmitting) onClose();
+      }}
     >
-      <div className="w-full max-w-lg bg-white h-full shadow-2xl flex flex-col">
-        <div className="px-6 py-5 border-b border-slate-200 flex items-start justify-between gap-3">
+      <div className="w-full max-w-xl max-h-[90vh] bg-white rounded-[12px] border border-slate-200 shadow-2xl flex flex-col overflow-hidden">
+        <div className="px-6 py-4 border-b border-slate-200 flex items-start justify-between gap-3 shrink-0">
           <div>
             <h2 id="driver-drawer-title" className="text-xl font-semibold text-slate-900">
               {isEdit ? 'Edit Driver' : 'Add Driver'}

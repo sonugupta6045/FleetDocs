@@ -44,18 +44,26 @@ export function AppShell() {
   const [notifOpen, setNotifOpen] = useState(false);
   const [profileOpen, setProfileOpen] = useState(false);
   const profileRef = useRef<HTMLDivElement | null>(null);
+  const notifRef = useRef<HTMLDivElement | null>(null);
   const { user, logout } = useAuth();
   const navigate = useNavigate();
 
   useEffect(() => {
-    if (!profileOpen) return;
+    if (!profileOpen && !notifOpen) return;
     const handleClickOutside = (event: MouseEvent) => {
-      if (profileRef.current && !profileRef.current.contains(event.target as Node)) {
+      const target = event.target as Node;
+      if (profileOpen && profileRef.current && !profileRef.current.contains(target)) {
         setProfileOpen(false);
+      }
+      if (notifOpen && notifRef.current && !notifRef.current.contains(target)) {
+        setNotifOpen(false);
       }
     };
     const handleEscape = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setProfileOpen(false);
+      if (event.key === 'Escape') {
+        setProfileOpen(false);
+        setNotifOpen(false);
+      }
     };
     document.addEventListener('mousedown', handleClickOutside);
     document.addEventListener('keydown', handleEscape);
@@ -63,12 +71,13 @@ export function AppShell() {
       document.removeEventListener('mousedown', handleClickOutside);
       document.removeEventListener('keydown', handleEscape);
     };
-  }, [profileOpen]);
+  }, [profileOpen, notifOpen]);
 
   const notifSummary = useQuery({
     queryKey: ['notifications'],
     queryFn: () => listNotifications(0, 20),
     enabled: Boolean(user),
+    refetchInterval: 60_000,
   });
   const unreadCount = notifSummary.data?.unreadCount ?? 0;
 
@@ -204,20 +213,26 @@ export function AppShell() {
           </div>
 
           <div className="flex items-center gap-2 ml-auto">
-            <button
-              type="button"
-              onClick={() => setNotifOpen((prev) => !prev)}
-              aria-label="Notifications"
-              className="relative min-w-[44px] min-h-[44px] flex items-center justify-center rounded-[8px] text-slate-600 hover:bg-slate-100"
-            >
-              <Bell className="w-5 h-5" />
-              {unreadCount > 0 && (
-                <span className="absolute top-1.5 right-1.5 min-w-[18px] h-[18px] px-1 rounded-full bg-[#B91C1C] text-white text-[11px] font-bold flex items-center justify-center">
-                  {unreadCount > 99 ? '99+' : unreadCount}
-                </span>
-              )}
-            </button>
-            <NotificationsPanel open={notifOpen} onClose={() => setNotifOpen(false)} />
+            <div className="relative" ref={notifRef}>
+              <button
+                type="button"
+                onClick={() => {
+                  setProfileOpen(false);
+                  setNotifOpen((prev) => !prev);
+                }}
+                aria-expanded={notifOpen}
+                aria-label="Notifications"
+                className="relative min-w-[44px] min-h-[44px] flex items-center justify-center rounded-[8px] text-slate-600 hover:bg-slate-100"
+              >
+                <Bell className="w-5 h-5" />
+                {unreadCount > 0 && (
+                  <span className="absolute top-1.5 right-1.5 min-w-[18px] h-[18px] px-1 rounded-full bg-[#B91C1C] text-white text-[11px] font-bold flex items-center justify-center">
+                    {unreadCount > 99 ? '99+' : unreadCount}
+                  </span>
+                )}
+              </button>
+              <NotificationsPanel open={notifOpen} onClose={() => setNotifOpen(false)} />
+            </div>
 
             <div className="relative" ref={profileRef}>
               <button

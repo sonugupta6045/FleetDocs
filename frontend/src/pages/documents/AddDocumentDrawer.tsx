@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AlertCircle, AlertTriangle, Camera, FileText, Trash2, Upload, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ApiError } from '@/lib/api';
+import { useEscapeKey } from '@/lib/useEscapeKey';
 import {
   createDocument,
   getDocumentFieldHints,
@@ -116,6 +117,8 @@ export function AddDocumentDrawer({
     };
   }, [previewUrl]);
 
+  useEscapeKey(open && !isSubmitting, onClose);
+
   if (!open) return null;
 
   const handleFilePicked = (file: File | null) => {
@@ -212,10 +215,13 @@ export function AddDocumentDrawer({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-[1px]"
+      className="fixed inset-0 !mt-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-[1px]"
       role="dialog"
       aria-modal="true"
       aria-labelledby="add-document-title"
+      onClick={(e) => {
+        if (e.target === e.currentTarget && !isSubmitting) onClose();
+      }}
     >
       <div className="w-full max-w-2xl max-h-[90vh] bg-white rounded-[12px] border border-slate-200 shadow-2xl flex flex-col overflow-hidden">
         <div className="px-6 py-4 border-b border-slate-200 flex items-start justify-between gap-3 shrink-0">
